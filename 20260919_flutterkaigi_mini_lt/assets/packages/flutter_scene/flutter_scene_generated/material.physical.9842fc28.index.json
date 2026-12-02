@@ -2,8 +2,8 @@
   "schema": 2,
   "package": "flutter_scene",
   "bundleName": "physical",
-  "shaderBundleFileName": "material.physical.a8efbd4b.shaderbundle",
-  "sidecarFileName": "material.physical.a8efbd4b.fmat.json",
+  "shaderBundleFileName": "material.physical.9842fc28.shaderbundle",
+  "sidecarFileName": "material.physical.9842fc28.fmat.json",
   "materials": {
     "PhysicalOpaque": {
       "entryName": "PhysicalOpaque",

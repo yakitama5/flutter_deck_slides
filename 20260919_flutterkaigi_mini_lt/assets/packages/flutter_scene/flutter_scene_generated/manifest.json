@@ -5,29 +5,29 @@
     {
       "family": "material",
       "id": "physical",
-      "file": "material.physical.a8efbd4b.index.json",
-      "stamp": "ac9c7c4e3a57041f",
+      "file": "material.physical.9842fc28.index.json",
+      "stamp": "0d78bf711bf77815",
       "target": "openglEs"
     },
     {
       "family": "material",
       "id": "physical#shaderbundle",
-      "file": "material.physical.a8efbd4b.shaderbundle",
-      "stamp": "ac9c7c4e3a57041f",
+      "file": "material.physical.9842fc28.shaderbundle",
+      "stamp": "0d78bf711bf77815",
       "target": "openglEs"
     },
     {
       "family": "material",
       "id": "physical#sidecar",
-      "file": "material.physical.a8efbd4b.fmat.json",
-      "stamp": "ac9c7c4e3a57041f",
+      "file": "material.physical.9842fc28.fmat.json",
+      "stamp": "0d78bf711bf77815",
       "target": "openglEs"
     },
     {
       "family": "shaderBundle",
       "id": "base",
-      "file": "shaderbundle.base.ffc4055c.shaderbundle",
-      "stamp": "2a182c1d08e78ef1",
+      "file": "shaderbundle.base.dfa9f2b0.shaderbundle",
+      "stamp": "56797d9228d50beb",
       "target": "openglEs"
     }
   ]
