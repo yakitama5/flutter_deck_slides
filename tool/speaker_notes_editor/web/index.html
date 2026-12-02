@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>発表者ノート</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon" aria-hidden="true"></span>発表者ノート</div>
+    <div class="deck-picker">
+      <label for="deck">デッキ</label>
+      <select id="deck" disabled><option>読み込み中…</option></select>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" aria-labelledby="slide-list-heading">
+      <div class="sidebar-heading">
+        <h2 id="slide-list-heading">スライド一覧</h2>
+        <span id="slide-count"></span>
+      </div>
+      <ol id="slide-list"></ol>
+    </nav>
+    <main>
+      <p id="loading" role="status">デッキを読み込んでいます…</p>
+      <div id="workspace" hidden>
+        <header class="slide-heading">
+          <div>
+            <p id="position"></p>
+            <h1 id="slide-title"></h1>
+          </div>
+          <div class="stepper">
+            <button id="previous" class="arrow previous" aria-label="前のスライド" title="前のスライド"></button>
+            <button id="next" class="arrow next" aria-label="次のスライド" title="次のスライド"></button>
+          </div>
+        </header>
+        <div class="panels">
+          <section class="panel preview-panel" aria-labelledby="preview-label">
+            <div class="panel-heading preview-heading">
+              <h2 id="preview-label">プレビュー</h2>
+              <a id="open-preview" target="_blank" rel="noopener" hidden>発表画面を開く</a>
+            </div>
+            <div id="preview"></div>
+          </section>
+          <section class="panel note-panel" aria-labelledby="note-label">
+            <div class="panel-heading note-actions">
+              <h2><label for="note" id="note-label">発表者ノート</label></h2>
+              <span id="note-state" role="status"></span>
+              <div class="save-group">
+                <kbd id="save-shortcut" aria-hidden="true"></kbd>
+                <button id="save" class="primary" disabled>保存</button>
+              </div>
+            </div>
+            <textarea id="note" spellcheck="true" placeholder="このスライドで話す内容を入力…" disabled></textarea>
+            <div id="conflict" hidden>
+              <p id="conflict-message" role="alert"></p>
+              <div id="comparison" hidden>
+                <h3>ファイルの最新版</h3>
+                <pre id="latest-text"></pre>
+                <button id="use-draft">下書きを残して編集を続ける</button>
+                <button id="use-file">ファイルの内容を使う</button>
+              </div>
+              <button id="refresh-conflict" hidden>最新版を取得</button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

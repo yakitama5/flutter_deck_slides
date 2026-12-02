@@ -37,7 +37,7 @@ LTと同じテーマでアンケートQRコードだけを表示する1枚のデ
 ```
 slides/<yyyymm>_<event>/   各スライド資料(Flutter アプリ, Web 専用)
 packages/<name>/           スライド間で共有する共通パッケージ(必要になったら追加)
-tool/                       melos scripts から呼び出す Dart 製の補助スクリプト
+tool/                       スライドの補助スクリプトとローカル編集ツール
 ```
 
 ## セットアップ
@@ -77,6 +77,16 @@ melos は `dev_dependencies` に含まれているため `dart run melos <comman
 | `dart run melos run create:slide -- <yyyymm>_<event>` | 新規スライドの雛形を作成 |
 
 `dart pub global activate melos` 済みであれば `melos <command>`(`dart run` 省略)でも同様に実行できます。
+
+## 発表者ノートをローカルで編集
+
+スライドをプレビューしながら、ブラウザで発表者ノートを編集できます。リポジトリのルートで起動し、表示された URL を開きます。
+
+```sh
+python3 -B -m tool.speaker_notes_editor.server
+```
+
+動作条件と編集手順は [発表者ノート編集のSkill](.agents/skills/edit-speaker-notes/SKILL.md) を参照してください。
 
 ## 新規スライドの作り方
 
