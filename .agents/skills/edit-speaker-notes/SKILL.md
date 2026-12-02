@@ -7,10 +7,10 @@ description: このリポジトリで発表者ノートや読み上げ原稿を�
 
 ## 編集画面を開く
 
-同じチェックアウトの編集画面が起動済みなら、既存の URL を使う。新たに起動する場合は、Python 3.10 以降で Git リポジトリのルートから実行する。
+同じチェックアウトの編集画面が起動済みなら、既存の URL を使う。新たに起動する場合は、Git リポジトリのルートで実行する。編集ツールに必要な Python だけを導入する場合は `mise install python` を実行する。
 
 ```sh
-python3 -B -m tool.speaker_notes_editor.server
+mise exec -- python -B -m tool.speaker_notes_editor.server
 ```
 
 サーバーは `127.0.0.1` にバインドし、既定ポートは `8768`。ポートが衝突する場合は `--port 0` を付けて空きポートを割り当て、ターミナルに表示された実際の URL を開く。ユーザーが編集画面を使う間は起動を維持し、終了時は自分で起動したプロセスを `Ctrl+C` で止める。
@@ -26,6 +26,6 @@ python3 -B -m tool.speaker_notes_editor.server
 リポジトリのルートから、保存処理のテストとブラウザ側 JavaScript の構文確認を実行する。
 
 ```sh
-python3 -B -m unittest tool.speaker_notes_editor.test_editor
+mise exec -- python -B -m unittest tool.speaker_notes_editor.test_editor
 node --check tool/speaker_notes_editor/web/app.js
 ```

@@ -42,10 +42,10 @@ tool/                       スライドの補助スクリプトとローカル�
 
 ## セットアップ
 
-このリポジトリでは Flutter SDK のバージョン管理に [mise](https://mise.jdx.dev/) を使用します(FVM は使いません)。
+このリポジトリでは Flutter SDK と Python のバージョンを [mise](https://mise.jdx.dev/) で管理します(FVM は使いません)。
 
 ```sh
-mise install       # mise.toml にピンされた Flutter SDK を導入
+mise install       # mise.toml で指定した Flutter SDK と Python を導入
 dart pub get       # ワークスペース全パッケージの依存解決(ルートに 1 つの pubspec.lock)
 ```
 
@@ -83,7 +83,7 @@ melos は `dev_dependencies` に含まれているため `dart run melos <comman
 スライドをプレビューしながら、ブラウザで発表者ノートを編集できます。リポジトリのルートで起動し、表示された URL を開きます。
 
 ```sh
-python3 -B -m tool.speaker_notes_editor.server
+mise exec -- python -B -m tool.speaker_notes_editor.server
 ```
 
 動作条件と編集手順は [発表者ノート編集のSkill](.agents/skills/edit-speaker-notes/SKILL.md) を参照してください。
