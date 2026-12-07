@@ -403,7 +403,7 @@ break
 default:s=null}s=A.X(s,t.N)
 return s},
 aUw(){var s=A.cR().b,r=s==null?null:s.canvasKitVariant
-s=A.aXs(A.aDg(B.IN,r==null?"auto":r))
+s=A.aXs(A.aDg(B.IO,r==null?"auto":r))
 return new A.a3(s,new A.aw3(),A.Z(s).h("a3<1,l>"))},
 aWK(a,b){return b+a},
 a_D(){var s=0,r=A.A(t.m),q,p,o,n
@@ -11707,7 +11707,7 @@ case 4:s=l.a
 s===$&&A.a()
 s=A.bp(s,200)
 r=A.bp(A.a3O(l,B.oN,B.Ik),24)
-q=A.bp(A.a3O(l,B.oN,B.J_),32)
+q=A.bp(A.a3O(l,B.oN,B.J0),32)
 p=A.bp(l.a,10)
 o=A.bp(l.a,12)
 l.d===$&&A.a()
@@ -11717,8 +11717,8 @@ break
 case 5:s=l.a
 s===$&&A.a()
 s=A.bp(A.Av(s+240),40)
-r=A.bp(A.a3O(l,B.oP,B.JD),24)
-q=A.bp(A.a3O(l,B.oP,B.JE),32)
+r=A.bp(A.a3O(l,B.oP,B.JE),24)
+q=A.bp(A.a3O(l,B.oP,B.JF),32)
 p=A.bp(l.a+15,8)
 o=A.bp(l.a+15,12)
 l.d===$&&A.a()
@@ -19800,7 +19800,7 @@ r.toString
 A.ez(r)
 q=a.j(0,"swipeEdge")
 q.toString
-return new A.ng(s,r,B.IG[A.dh(q)])},
+return new A.ng(s,r,B.IH[A.dh(q)])},
 CO:function CO(a,b){this.a=a
 this.b=b},
 ng:function ng(a,b,c){this.a=a
@@ -22019,7 +22019,7 @@ if(a.as!==q)return q?-1:1
 return 0},
 aOe(a,b){var s=A.Z(b).h("a3<1,ds>")
 s=A.X(new A.a3(b,new A.a4G(),s),s.h("ak.E"))
-return A.aNw(!0,s,a,B.Ja,!0,B.EH,null)},
+return A.aNw(!0,s,a,B.Jb,!0,B.EH,null)},
 ayt(a){var s
 try{a.dI()}catch(s){a.Pp()}a.w=B.Yl
 try{a.be(A.aXn())}catch(s){}},
@@ -22571,7 +22571,7 @@ _.as=!0
 _.at=!1
 _.$ti=d},
 ayQ(a,b){var s
-if(a.i(0,b))return new A.Jq(B.Jg)
+if(a.i(0,b))return new A.Jq(B.Jh)
 s=A.b([],t.fJ)
 A.bV()
 a.n_(new A.a8z(b,A.at(t.u),s))
@@ -26810,7 +26810,7 @@ B.b.M(r,A.b(b.split("/"),s))
 return"/"+new A.aY(r,new A.awS(),A.Z(r).h("aY<1>")).bc(0,"/")},
 awc:function awc(){},
 awS:function awS(){},
-LO(a,b,c,d){var s=A.b([],t.s),r=new A.zH(c,b,a,s,d,B.Jj,null)
+LO(a,b,c,d){var s=A.b([],t.s),r=new A.zH(c,b,a,s,d,B.Jk,null)
 r.z=A.aIY(c,s,!0)
 return r},
 uY:function uY(){},
@@ -27936,7 +27936,7 @@ a7Q(a){var s=a/100
 return(s<=0.0031308?s*12.92:1.055*Math.pow(s,0.4166666666666667)-0.055)*255},
 ayI(a){var s=Math.pow(Math.abs(a),0.42)
 return A.pI(a)*400*s/(s+27.13)},
-ayJ(a){var s=A.az2(a,B.JC),r=A.ayI(s[0]),q=A.ayI(s[1]),p=A.ayI(s[2])
+ayJ(a){var s=A.az2(a,B.JD),r=A.ayI(s[0]),q=A.ayI(s[1]),p=A.ayI(s[2])
 return Math.atan2((r+q-2*p)/9,(11*r+-12*q+p)/11)},
 aOW(a,b){var s,r,q,p,o,n=B.i.bM(b,4)<=1?0:100,m=(b&1)===0?0:100
 if(b<4){s=(a-n*0.7152-m*0.0722)/0.2126
@@ -27971,7 +27971,7 @@ if(q!==p){if(q<p){o=B.c.eH(A.a7Q(q)-0.5)
 n=B.c.hU(A.a7Q(a[r])-0.5)}else{o=B.c.hU(A.a7Q(q)-0.5)
 n=B.c.eH(A.a7Q(a[r])-0.5)}for(m=0;m<8;++m)if(Math.abs(n-o)<=1)break
 else{l=B.c.eH((o+n)/2)
-k=B.JL[l]
+k=B.JM[l]
 q=c[r]
 j=(k-q)/(a[r]-q)
 q=c[0]
@@ -29150,7 +29150,7 @@ wa(){var s=this.as
 s===$&&A.a()
 return s},
 wb(a,b,c,d){var s,r,q,p
-if(a<0||b<0)return B.J8
+if(a<0||b<0)return B.J9
 s=this.a
 s===$&&A.a()
 s=s.a
@@ -29169,7 +29169,7 @@ l.push(new A.dV(n[0],n[1],n[2],n[3],B.kO[m]))}return l},
 cM(a){var s,r,q=this.a
 q===$&&A.a()
 s=q.a.getGlyphPositionAtCoordinate(a.a,a.b)
-r=B.II[J.ae(s.affinity.value)]
+r=B.IJ[J.ae(s.affinity.value)]
 return new A.aa(J.ae(s.pos),r)},
 Ll(a){var s=this.a
 s===$&&A.a()
@@ -29424,7 +29424,7 @@ i(a,b){if(b==null)return!1
 if(!(b instanceof A.oZ))return!1
 return b.d===this.d&&b.b==this.b&&A.fz(b.c,this.c)},
 gt(a){var s=this,r=s.c
-return A.P(s.d,s.a,s.b,A.bb(r==null?B.Jf:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+return A.P(s.d,s.a,s.b,A.bb(r==null?B.Jg:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 $ihp:1}
 A.xZ.prototype={
 VI(a,b){var s=this.OR(a),r=A.aU(new A.a1F(this,b,s))
@@ -29969,7 +29969,7 @@ p.toString
 p=p>0}else p=!1
 if(p)return q}o=this.aaB(a,b)
 if(o.length===1)return B.b.gX(o)
-for(r=0;r<7;++r){q=A.aDj(o,new A.a5G(B.Io[r]))
+for(r=0;r<7;++r){q=A.aDj(o,new A.a5G(B.Ip[r]))
 if(q!=null)return q}return B.b.gX(o)},
 abj(a){var s,r,q
 if(B.hR.ah(a)){s=B.hR.j(0,a)
@@ -34900,7 +34900,7 @@ ab8(){var s=this,r=s.r
 if(r==null){r=s.r=new A.IJ(s.c)
 r.d=new A.a5g(s)}return r},
 Kz(a){var s,r,q,p,o,n,m=this
-if(B.b.A(B.JI,a.type)){s=m.ab8()
+if(B.b.A(B.JJ,a.type)){s=m.ab8()
 s.toString
 r=m.c.$0()
 q=r.b
@@ -34913,7 +34913,7 @@ if(m.f!==B.oo){m.f=B.oo
 m.RH()}}return m.d.a.a1S(a)},
 RH(){var s,r
 for(s=this.w,r=0;r<s.length;++r)s[r].$1(this.f)},
-a1R(a){if(B.b.A(B.J2,a))return this.f===B.hv
+a1R(a){if(B.b.A(B.J3,a))return this.f===B.hv
 return!1}}
 A.a5h.prototype={
 $0(){return new A.ju(Date.now(),0,!1)},
@@ -42261,7 +42261,7 @@ if(o>0)return s
 return null}}
 A.alV.prototype={
 D(a,b){this.OO(b,0,b.length,!1)},
-aX(){this.OO(B.J6,0,0,!0)}}
+aX(){this.OO(B.J7,0,0,!0)}}
 A.avh.prototype={
 OO(a,b,c,d){var s=this.b.apX(a,b,c,d)
 if(s!=null)this.a.nH(s,0,s.length,d)}}
@@ -46541,7 +46541,7 @@ r=A.lb(B.M3,B.f,r==null?1:r)
 r.toString
 q=p.ac(q.gq())
 if(q==null)q=1
-return A.akk(A.aF6(null,B.D,new A.ug(q,B.ID,new A.d4(B.BD,this.e)),s,1,B.Qh),null,r)}}
+return A.akk(A.aF6(null,B.D,new A.ug(q,B.IE,new A.d4(B.BD,this.e)),s,1,B.Qh),null,r)}}
 A.HI.prototype={
 l(){var s=this,r=s.bH$
 if(r!=null)r.J(s.gha())
@@ -50076,7 +50076,7 @@ A.w3.prototype={
 I(){return"_CornerId."+this.b}}
 A.lY.prototype={}
 A.uj.prototype={
-kT(){var s,r,q,p=this,o=A.aVA(B.IW,new A.abS(p,p.b.gaN().U(0,p.a.gaN()))),n=p.a
+kT(){var s,r,q,p=this,o=A.aVA(B.IX,new A.abS(p,p.b.gaN().U(0,p.a.gaN()))),n=p.a
 n.toString
 s=o.a
 r=p.px(n,s)
@@ -52845,7 +52845,7 @@ r.f=s.d},
 $S:0}
 A.MK.prototype={
 F(a){var s=this.c.R(0,new A.h(0,40.95))
-return A.aF6(A.kB(null,B.E1,!0),B.u,new A.ug(1,B.Jr,new A.d4(B.BC,B.q)),s,1.25,B.Qi)}}
+return A.aF6(A.kB(null,B.E1,!0),B.u,new A.ug(1,B.Js,new A.d4(B.BC,B.q)),s,1.25,B.Qi)}}
 A.pH.prototype={
 I(){return"MaterialType."+this.b}}
 A.As.prototype={
@@ -53863,7 +53863,7 @@ $R:3,
 $S:223}
 A.Nr.prototype={
 a75(a){var s=t.Tr
-s=A.X(new A.a3(B.IV,new A.ad9(a),s),s.h("ak.E"))
+s=A.X(new A.a3(B.IW,new A.ad9(a),s),s.h("ak.E"))
 return s},
 i(a,b){if(b==null)return!1
 if(this===b)return!0
@@ -58441,7 +58441,7 @@ return new A.mI(r.a.cl(s.gij()),r.b,r.c)},
 cM(a){var s=this.b
 return s.a.c.cM(a.U(0,s.gij()))},
 qh(){var s,r,q=this.b,p=q.gij()
-if(!isFinite(p.a)||!isFinite(p.b))return B.J9
+if(!isFinite(p.a)||!isFinite(p.b))return B.Ja
 s=q.f
 if(s==null){s=q.a.c.qh()
 q.f=s}if(p.i(0,B.f))r=s
@@ -58638,7 +58638,7 @@ p=e==null?h.gnF():e
 o=h.r
 o=o==null?g:o*a2+a1
 n=h.w
-n=n==null?g:B.JK[B.i.aK(n.gof(),0,8)]
+n=n==null?g:B.JL[B.i.aK(n.gof(),0,8)]
 m=h.y
 m=m==null?g:m*a6+a5
 l=h.z
@@ -67728,7 +67728,7 @@ break
 case 1:return A.y(q,r)}})
 return A.z($async$EP,r)},
 aaT(a,b){var s,r,q,p
-if(a===b)return B.Ji
+if(a===b)return B.Jj
 s=A.b([],t.QP)
 if(a==null)s.push(b)
 else{r=B.b.hl(B.eQ,a)
@@ -69881,7 +69881,7 @@ A.lm.prototype={}
 A.NQ.prototype={
 lk(a,b){var s,r,q,p,o,n=$.V.ae$.d.c
 if(n==null||n.e==null)return!1
-for(s=t.A,r=0;r<2;++r){q=B.J3[r]
+for(s=t.A,r=0;r<2;++r){q=B.J4[r]
 p=n.e
 p.toString
 o=A.axX(p,q,s)
@@ -70185,7 +70185,7 @@ r=n.gafo()
 q=n.a
 q=q.ch
 q.toString
-l.a=A.ayz(!0,A.aEB(B.D,r,s,q,A.aIR(),n.gagO(),m,n.gahr(),B.Je,!0,!0,"nav",B.W5),"Navigator Scope",!0,m,m,m,m,m)}else{s=n.a.z
+l.a=A.ayz(!0,A.aEB(B.D,r,s,q,A.aIR(),n.gagO(),m,n.gahr(),B.Jf,!0,!0,"nav",B.W5),"Navigator Scope",!0,m,m,m,m,m)}else{s=n.a.z
 if(s!=null){r=s.d
 r===$&&A.a()
 q=s.e
@@ -72395,7 +72395,7 @@ h.GI()
 r=h.gabC()
 q=q.v6
 h.e!==$&&A.aB()
-h.e=new A.P9(f,new A.bU(B.L8,l),new A.pz(),p,B.c4,0,k,h.gaed(),h.gaef(),r,B.c4,0,j,h.gae7(),h.gae9(),r,i,B.Jh,s,g.CW,g.cx,g.cy,o,g,n,m,g.x,q,new A.JX(),new A.JX())
+h.e=new A.P9(f,new A.bU(B.L8,l),new A.pz(),p,B.c4,0,k,h.gaed(),h.gaef(),r,B.c4,0,j,h.gae7(),h.gae9(),r,i,B.Ji,s,g.CW,g.cx,g.cy,o,g,n,m,g.x,q,new A.JX(),new A.JX())
 return h},
 xl(a,b){var s,r,q,p=this,o=p.a.c,n=o.a.a.length
 if(n<a.b||n<a.a)return
@@ -75756,7 +75756,7 @@ if(b==null)return!1
 if(J.R(b)!==A.u(s))return!1
 return b instanceof A.d2&&b.a===s.a&&b.b==s.b&&b.c==s.c&&b.d===s.d&&A.bW(null,null)},
 gt(a){var s=this
-return A.P(s.a,s.b,s.c,s.d,A.bb(B.J7),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+return A.P(s.a,s.b,s.c,s.d,A.bb(B.J8),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 k(a){return"IconData(U+"+B.d.lr(B.i.lC(this.a,16).toUpperCase(),5,"0")+")"}}
 A.pn.prototype={
 bz(a){return!this.w.i(0,a.w)},
@@ -77490,7 +77490,7 @@ F(a){var s,r,q=this,p=null,o=q.gadA(),n=A.kT(a),m=q.c3$,l=q.d
 l===$&&A.a()
 s=q.a.ay
 if(l.gL()==null){r=q.gNI()
-r=J.u3(r.slice(0),A.Z(r).c)}else r=B.Jk
+r=J.u3(r.slice(0),A.Z(r).c)}else r=B.Jl
 return new A.pk(p,new A.dd(new A.acI(q,a),A.Al(B.bK,new A.IE(!1,A.ayA(A.kR(!0,p,A.akB(m,new A.uw(r,s,l)),p,p,p,q.y,!1,p,p,p,p,p,!0),p,n),p),o,q.gadn(),p,p,o),p,t.w3),p)}}
 A.acD.prototype={
 $1(a){var s,r=this.a
@@ -83044,7 +83044,7 @@ r.yA()
 return s.aT()},
 l(){var s,r,q,p,o=this
 for(s=o.b,r=s.length,q=o.gEV(),p=0;p<s.length;s.length===r||(0,A.w)(s),++p)s[p].J(q)
-o.b=B.Jd
+o.b=B.Je
 o.y=!1
 o.eA()},
 dU(a,b){return a.mm(b)},
@@ -83848,7 +83848,7 @@ g.p2=A.p(t.D2,q)
 p=g.p1
 s=s.c
 g.p1=A.p(s,q)
-for(o=0;o<4;++o){n=B.IP[o]
+for(o=0;o<4;++o){n=B.IQ[o]
 m=f.anB(n)
 l=m==null?null:m.a
 k=p.j(0,n)
@@ -86942,7 +86942,7 @@ s.al()}q=a.a
 if(q!==r.r.a)r.b.sq(new A.iJ(q,null,null))
 if(a.b!==r.r.b)r.a.KS()
 q=a.e
-if(q!==r.r.e)r.d.sq(A.aDg(B.IU,q))
+if(q!==r.r.e)r.d.sq(A.aDg(B.IV,q))
 r.r=a}}
 A.Lf.prototype={
 F(a){var s=a.Y(t.T).f.b
@@ -87127,7 +87127,7 @@ k=e.y
 i=e.z
 h=A.a8(a)
 s=3
-return A.q(p.tj(A.Aw(A.aDk(new A.l7(A.a6t(a0,m),B.Lm,B.Jc,null,null,"",h,null,k,i,!1,null),new A.KY(c,e.b,e.c,e.d,e.e,e.f,e.r,e.w,e.x,k,i,e.Q,a3)),d),b,l,j,n*a2,a1),$async$vV)
+return A.q(p.tj(A.Aw(A.aDk(new A.l7(A.a6t(a0,m),B.Lm,B.Jd,null,null,"",h,null,k,i,!1,null),new A.KY(c,e.b,e.c,e.d,e.e,e.f,e.r,e.w,e.x,k,i,e.Q,a3)),d),b,l,j,n*a2,a1),$async$vV)
 case 3:g=a5
 s=g!=null?4:5
 break
@@ -87492,7 +87492,7 @@ i6(){return},
 l(){return}}
 A.Lc.prototype={
 a_1(a){var s=this.a.j(0,a)
-return s==null?B.Jb:s},
+return s==null?B.Jc:s},
 a2g(a,b){J.dK(this.a.bl(a,new A.a65()),A.b([b],t.yv));++this.c
 this.al()},
 amF(a,b){var s=this.a.j(0,a)
@@ -87790,7 +87790,7 @@ this.al()},
 Km(a,b,c,d,e,f){var s,r,q,p,o,n,m,l,k,j,i=this
 if(c.gT(0))return
 s=i.r.Wi(b,c,e)
-r=new Float64Array(A.iq(B.IS))
+r=new Float64Array(A.iq(B.IT))
 $.U()
 q=new A.a1X(B.b_,B.b_,r,B.cd,d)
 r=d.b
@@ -88600,7 +88600,7 @@ $0(){var s=0,r=A.A(t.H),q=this,p,o,n,m,l
 var $async$$0=A.B(function(a,b){if(a===1)return A.x(b,r)
 for(;;)switch(s){case 0:l=q.a
 s=2
-return A.q(l.a.JL(B.Jy),$async$$0)
+return A.q(l.a.JL(B.Jz),$async$$0)
 case 2:p=l.b
 o=l.c
 n=t.mo
@@ -88890,7 +88890,7 @@ return r==null?b.a(r):r},
 k(a){return"RouterConfiguration: "+A.j(this.a.a.a)},
 apm(){var s,r,q,p,o,n=new A.cm("")
 n.a="Full paths for routes:\n"
-this.P_(this.a.a.a,"",B.Jl,n)
+this.P_(this.a.a.a,"",B.Jm,n)
 s=this.e
 if(s.a!==0){n.a+="known full paths for route names:\n"
 for(s=new A.e2(s,A.k(s).h("e2<1,2>")).gZ(0);s.n();){r=s.d
@@ -90439,7 +90439,7 @@ $S:626}
 A.adv.prototype={
 Nq(a){$.a_V().m(0,this,a)}}
 A.j5.prototype={
-F(a){var s=this,r=null,q=s.d,p=q.a,o=q.b,n=s.r?B.Ju:r
+F(a){var s=this,r=null,q=s.d,p=q.a,o=q.b,n=s.r?B.Jv:r
 return A.NK(r,A.zb(A.eb(s.c,r,r,r,r,r,!1,r,A.j_(r,r,B.E2,r,r,r,r,r,"Kiwi Maru",r,r,s.e,r,r,B.W,r,s.f,!0,r,r,r,r,r,n,r,r),B.fm,r,r,B.bg),B.jm),(q.d-o)*675,r,p*1200,r,o*675,(q.c-p)*1200)}}
 A.BU.prototype={
 ai(){return new A.WI()}}
@@ -90465,7 +90465,7 @@ this.aD()},
 F(a){var s,r,q,p,o,n=this,m=A.aFO(null,!1,t.dm),l=n.f
 l===$&&A.a()
 s=A.b([n.a7E()],t.p)
-for(r=A.a8y(B.JM,0,t.c0),q=J.b9(r.a),r=r.b,p=new A.u_(q,r);p.n();){o=p.c
+for(r=A.a8y(B.In,0,t.c0),q=J.b9(r.a),r=r.b,p=new A.u_(q,r);p.n();){o=p.c
 o=o>=0?new A.aj(r+o,q.gK()):A.a2(A.bR())
 s.push(n.a7F(o.b,o.a+1))}s.push(n.a7y())
 s.push(A.a6m(new A.at0(),B.FK))
@@ -90475,13 +90475,13 @@ s.push(A.a6m(new A.at3(),B.FJ))
 return new A.zi(new A.Lt(m),new A.zj(B.cY,B.dd,B.bb,B.bc,B.cw,B.de,!1,B.df,B.cZ,l),s,B.iG,null)},
 a7E(){var s=this.e
 s===$&&A.a()
-return A.a6k(new A.asZ(),A.a6n(B.bb,B.bc,!0,B.fd,"/front-cover","\u305d\u308c\u3067\u306f\u3001\u767a\u8868\u3092\u59cb\u3081\u307e\u3059\u3002\n\u304a\u306f\u306a\u3057\u306f\u5b50\u4f9b\u3082\u697d\u3057\u3081\u308b\u3088\u3046\u306b\u4f5c\u3063\u305f\u306e\u3067\u3001\u304a\u5b50\u3055\u3093\u304c\u304a\u3089\u308c\u308b\u65b9\u306f\u3001\u305c\u3072\u4e00\u7dd2\u306b\u805e\u3044\u3066\u4e0b\u3055\u3044\u3002\n\u305d\u308c\u3067\u306f\u3001\u59cb\u3081\u3066\u3044\u304d\u307e\u3059\u3002\n","\u524d\u30ab\u30d0\u30fc",s))},
+return A.a6k(new A.asZ(),A.a6n(B.bb,B.bc,!0,B.fd,"/front-cover","\u305d\u308c\u3067\u306f\u3001\u767a\u8868\u3092\u59cb\u3081\u307e\u3059\u3002\n\u30ab\u30b9\u30bf\u30de\u30fc\u30c6\u30c3\u30af\u306e\u7af9\u539f\u3068\u3044\u3044\u307e\u3059\u3002\n\n\u79c1\u306f2\u5e74\u524d\u306b\u80b2\u4f11\u3092\u53d6\u5f97\u3057\u307e\u3057\u3066\u3001\u4eca\u56de\u306f\u305d\u306e\u6642\u306b\u3053\u3069\u3082\u306e\u305f\u3081\u306b\u7d75\u672c\u306e\u3054\u7d39\u4ecb\u3092\u3057\u305f\u3044\u3068\u601d\u3044\u307e\u3059\u3002\n\n\u30c6\u30fc\u30de\u306f\u30a8\u30f3\u30b8\u30cb\u30a2\u5411\u3051\u306b\u3057\u3066\u3044\u308b\u306e\u3067\u3001\u305c\u3072\u6700\u5f8c\u307e\u3067\u304a\u4ed8\u304d\u5408\u3044\u304f\u3060\u3055\u3044\u3002\n\u305d\u308c\u3067\u306f\u3001\u59cb\u3081\u3066\u3044\u304d\u307e\u3059\u3002\n","\u524d\u30ab\u30d0\u30fc",s))},
 a7F(a,b){var s=this.e
 s===$&&A.a()
 return A.a6k(new A.at_(b,a),A.a6n(B.bb,B.bc,!1,A.bZ([a.c],t.N),a.a,a.d,a.b,s))},
 a7y(){var s=this.e
 s===$&&A.a()
-return A.a6k(new A.asY(),A.a6n(B.bb,B.bc,!1,B.fd,"/back-cover","\u3068\u3044\u3046\u3053\u3068\u3067\u3001\u304a\u8a71\u306f\u4ee5\u4e0a\u3067\u3059\u3002\n\u3053\u3053\u304b\u3089\u306f\u3001\u30a8\u30f3\u30b8\u30cb\u30a2\u306e\u7686\u3055\u3093\u5411\u3051\u306b\u3001\u3053\u306e\u7d75\u672c\u306e\u3082\u3068\u306b\u306a\u3063\u305f\u8003\u3048\u65b9\u3092\u5c11\u3057\u3060\u3051\u304a\u8a71\u3057\u3057\u307e\u3059\u3002\n","\u88cf\u8868\u7d19",s))}}
+return A.a6k(new A.asY(),A.a6n(B.bb,B.bc,!1,B.fd,"/back-cover","\u3068\u3044\u3046\u3053\u3068\u3067\u3001\u304a\u8a71\u306f\u4ee5\u4e0a\u3067\u3059\u3002\n\u8336\u756a\u306b\u4ed8\u304d\u5408\u3063\u3066\u3044\u305f\u3060\u3044\u3066\u3042\u308a\u304c\u3068\u3046\u3054\u3056\u3044\u307e\u3057\u305f\u3002\n\n\u3053\u3053\u304b\u3089\u306f\u3001\u30a8\u30f3\u30b8\u30cb\u30a2\u306e\u304a\u53cb\u9054\u5411\u3051\u306b\u3001\u3053\u306e\u7d75\u672c\u306e\u30c6\u30fc\u30de\u3092\u5c11\u3057\u304a\u8a71\u3057\u3055\u305b\u3066\u304f\u3060\u3055\u3044\u3002\n","\u88cf\u8868\u7d19",s))}}
 A.at0.prototype={
 $1(a){return B.Zs},
 $S:71}
@@ -94264,14 +94264,14 @@ B.fd=new A.dz(B.aP,0,t.fF)
 B.df=new A.Lk(null,null)
 B.Ca=new A.a69()
 B.eK=new A.tM(B.bm,null,B.Ca)
-B.FH=new A.kP("/after-story/ai-yagni","AI\u6642\u4ee3\u306bYAGNI\u3078\u7acb\u3061\u8fd4\u308b","AI\u3092\u4f7f\u3046\u3068\u3001\u601d\u3044\u3064\u3044\u305f\u6a5f\u80fd\u3092\u3059\u3050\u306b\u5f62\u306b\u3067\u304d\u308b\u3088\u3046\u306b\u306a\u308a\u307e\u3057\u305f\u3002\n\u6a5f\u80fd\u3092\u672c\u756a\u306b\u51fa\u3059\u3068\u3001\u305d\u306e\u5f8c\u3082\u30c6\u30b9\u30c8\u3084\u4f9d\u5b58\u30e9\u30a4\u30d6\u30e9\u30ea\u306e\u66f4\u65b0\u304c\u7d9a\u304d\u307e\u3059\u3002\u969c\u5bb3\u304c\u8d77\u304d\u308c\u3070\u3001\u305d\u306e\u5bfe\u5fdc\u3082\u5fc5\u8981\u3067\u3059\u3002\n\n\u305f\u3068\u3048\u3070\u3001\u5916\u90e8\u30b5\u30fc\u30d3\u30b9\u3078\u306e\u901a\u77e5\u3092\u8db3\u3059\u3068\u3001\u901a\u77e5\u304c\u5c4a\u304b\u306a\u3044\u3068\u304d\u306e\u8abf\u67fb\u3082\u5fc5\u8981\u306b\u306a\u308a\u307e\u3059\u3002\n\u9001\u4fe1\u306b\u4f7f\u3046\u6a29\u9650\u3092\u7ba1\u7406\u3057\u305f\u308a\u3001\u901a\u77e5\u306b\u500b\u4eba\u60c5\u5831\u3092\u3069\u3053\u307e\u3067\u542b\u3081\u3066\u3088\u3044\u304b\u8003\u3048\u305f\u308a\u3059\u308b\u5fc5\u8981\u3082\u3042\u308a\u307e\u3059\u3002\n\n\u3059\u3050\u4f5c\u308c\u308b\u3088\u3046\u306b\u306a\u3063\u305f\u4eca\u3082\u3001YAGNI\u306b\u7acb\u3061\u8fd4\u308b\u3053\u3068\u306f\u5927\u4e8b\u3060\u3068\u601d\u3063\u3066\u3044\u307e\u3059\u3002\n",!1,!1,1,B.fd,B.bb,B.bc,null,B.cY,B.dd,B.bb,B.bc,B.cw,B.de,!0,B.df,B.cZ,B.eK)
+B.FH=new A.kP("/after-story/ai-yagni","AI\u6642\u4ee3\u306bYAGNI\u3078\u7acb\u3061\u8fd4\u308b","AI\u3092\u4f7f\u3046\u3068\u3001\u601d\u3044\u3064\u3044\u305f\u6a5f\u80fd\u3092\u3059\u3050\u306b\u5f62\u306b\u3067\u304d\u308b\u3088\u3046\u306b\u306a\u308a\u307e\u3057\u305f\u3002\n\u6a5f\u80fd\u8ffd\u52a0\u304c\u30ab\u30f3\u30bf\u30f3\u306b\u306a\u3063\u3066\u3082\u3001\u305d\u306e\u5f8c\u3082\u30c6\u30b9\u30c8\u3084\u4fdd\u5b88\u306f\u305a\u3063\u3068\u7d9a\u304d\u307e\u3059\u3002\n\u969c\u5bb3\u304c\u8d77\u304d\u308c\u3070\u3001\u305d\u306e\u5bfe\u5fdc\u3082\u5fc5\u8981\u3067\u3059\u3002\n\n\u4f5c\u308b\u3053\u3068\u306e\u30cf\u30fc\u30c9\u30eb\u304c\u4e0b\u304c\u3063\u305f\u4eca\u3001\u3053\u3046\u3044\u3063\u305f\u521d\u5fc3\u306b\u7acb\u3061\u8fd4\u308b\u3053\u3068\u306f\u5927\u4e8b\u3060\u3068\u601d\u3063\u3066\u3044\u307e\u3059\u3002\n",!1,!1,1,B.fd,B.bb,B.bc,null,B.cY,B.dd,B.bb,B.bc,B.cw,B.de,!0,B.df,B.cZ,B.eK)
 B.LN={[u.C]:0}
 B.Pc=new A.dz(B.LN,1,t.fF)
-B.FI=new A.kP("/09-yagni-comparison","YAGNI\u539f\u5247","\u30ea\u30b9\u304f\u3093\u304c\u3084\u308a\u305f\u304b\u3063\u305f\u306e\u306f\u3001\u68ee\u306e\u30ec\u30fc\u30b9\u3067\u5730\u9762\u3092\u8d70\u3063\u3066\u30b4\u30fc\u30eb\u3059\u308b\u3053\u3068\u3067\u3057\u305f\u3002\n\u3044\u3064\u304b\u4f7f\u3046\u304b\u3082\u3068\u601d\u3063\u3066\u7fbd\u3084\u30aa\u30fc\u30eb\u3092\u3064\u3051\u305f\u3089\u3001\u8eca\u304c\u91cd\u304f\u306a\u3063\u3066\u3001\u7fbd\u304c\u6728\u306b\u5f15\u3063\u304b\u304b\u3063\u3066\u3057\u307e\u3044\u307e\u3057\u305f\u3002\n\u8d70\u308b\u305f\u3081\u306e\u8eca\u306b\u4f5c\u308a\u76f4\u3057\u305f\u3089\u3001\u3088\u3046\u3084\u304f\u30b4\u30fc\u30eb\u3067\u304d\u307e\u3057\u305f\u3002\n\u5ddd\u3092\u6e21\u308b\u3053\u3068\u306b\u306a\u3063\u305f\u3089\u3001\u305d\u306e\u3068\u304d\u306b\u30aa\u30fc\u30eb\u3092\u3064\u3051\u308c\u3070\u3044\u3044\u3093\u3067\u3059\u3088\u306d\u3002\n\n\u3053\u306e\u8a71\u306f\u3001AI\u3092\u4f7f\u3063\u305f\u958b\u767a\u306b\u3082\u5f53\u3066\u306f\u307e\u308a\u307e\u3059\u3002\n",!1,!1,1,B.Pc,B.bb,B.bc,null,B.cY,B.dd,B.bb,B.bc,B.cw,B.de,!0,B.df,B.cZ,B.eK)
+B.FI=new A.kP("/09-yagni-comparison","YAGNI\u539f\u5247","\u5c06\u6765\u3092\u8003\u616e\u3057\u305f\u8a2d\u8a08\u3084\u4ed5\u7d44\u307f\u306f\u3082\u3061\u308d\u3093\u5927\u4e8b\u3067\u3059\u304c\u3001\u4eca\u5fc5\u8981\u306a\u3044\u3082\u306e\u307e\u3067\u4f5c\u3063\u3066\u3057\u307e\u3063\u3066\u3001\u672c\u5f53\u306b\u3084\u308a\u305f\u3044\u3053\u3068\u304c\u304a\u3056\u306a\u308a\u306b\u306a\u3063\u3066\u3057\u307e\u3063\u3066\u306f\u5143\u3082\u5b50\u3082\u3042\u308a\u307e\u305b\u3093\u3002\n\nYAGNI\u539f\u5247\u306f\u5927\u6614\u304b\u3089\u3042\u308b\u539f\u5247\u3067\u3059\u304c\u3001\n\u300c\u5fc5\u8981\u306a\u3082\u306e\u3092\u5fc5\u8981\u306a\u6642\u306b\u4f5c\u308b\u300d\u3068\u3044\u3046\u8003\u3048\u306f\u3001AI\u3092\u4f7f\u3063\u305f\u73fe\u4ee3\u306e\u958b\u767a\u306b\u3082\u5f53\u3066\u306f\u307e\u308a\u307e\u3059\u3002\n",!1,!1,1,B.Pc,B.bb,B.bc,null,B.cY,B.dd,B.bb,B.bc,B.cw,B.de,!0,B.df,B.cZ,B.eK)
 B.LM={[u.W]:0}
 B.P9=new A.dz(B.LM,1,t.fF)
-B.FJ=new A.kP("/after-story/ending-art","\u30a8\u30f3\u30c7\u30a3\u30f3\u30b0","\u3054\u6e05\u8074\u3042\u308a\u304c\u3068\u3046\u3054\u3056\u3044\u307e\u3057\u305f\u3002\n",!1,!1,1,B.P9,B.bb,B.bc,null,B.cY,B.dd,B.bb,B.bc,B.cw,B.de,!0,B.df,B.cZ,B.eK)
-B.FK=new A.kP("/after-story/yagni-principle","YAGNI\u539f\u5247","\u3053\u306e\u7d75\u672c\u306e\u3082\u3068\u306b\u306a\u3063\u305f\u306e\u304c\u3001\u3053\u3061\u3089\u3067\u3059\u3002\n\n\uff3b\u9032\u3080\uff3d\nYAGNI\uff08\u30e4\u30b0\u30cb\uff09\u539f\u5247\u3067\u3059\u3002\n\n\uff3b\u9032\u3080\uff3d\n\u300cYou Aren\u2019t Gonna Need It\u300d\u306e\u7565\u3067\u3001\u958b\u767a\u3067\u306f\u300c\u5fc5\u8981\u306b\u306a\u3063\u305f\u3068\u304d\u306b\u4f5c\u308b\u300d\u3068\u3044\u3046\u8003\u3048\u65b9\u3067\u3059\u3002\n",!1,!1,3,B.fd,B.bb,B.bc,null,B.cY,B.dd,B.bb,B.bc,B.cw,B.de,!0,B.df,B.cZ,B.eK)
+B.FJ=new A.kP("/after-story/ending-art","\u30a8\u30f3\u30c7\u30a3\u30f3\u30b0","\u3068\u3044\u3046\u3053\u3068\u3067\u3001\u306a\u3093\u3067\u3082\u4f5c\u308c\u308b\u304b\u3089\u3053\u305d\u3001\u4f5c\u308b\u3082\u306e\u3092\u8003\u3048\u3088\u3046\u3068\u3044\u3046\u304a\u306f\u306a\u3057\u3067\u3057\u305f\u3002\n\u3054\u6e05\u8074\u3042\u308a\u304c\u3068\u3046\u3054\u3056\u3044\u307e\u3057\u305f\u3002\n",!1,!1,1,B.P9,B.bb,B.bc,null,B.cY,B.dd,B.bb,B.bc,B.cw,B.de,!0,B.df,B.cZ,B.eK)
+B.FK=new A.kP("/after-story/yagni-principle","YAGNI\u539f\u5247","\u3053\u306e\u7d75\u672c\u306e\u3082\u3068\u306b\u306a\u3063\u305f\u306e\u304c\u3001\u3053\u3061\u3089\n\n\uff3b\u9032\u3080\uff3d\nYAGNI\uff08\u30e4\u30b0\u30cb\uff09\u539f\u5247\u3067\u3059\u3002\n\n\uff3b\u9032\u3080\uff3d\n\u300cYou Aren\u2019t Gonna Need It\u300d\u306e\u7565\u3067\u3001\u3088\u304f\u300c\u305d\u3093\u306a\u306e\u5fc5\u8981\u306a\u3044\u3063\u3066\u300d\u306e\u3088\u3046\u306a\u30cb\u30e5\u30a2\u30f3\u30b9\u3067\u4f7f\u308f\u308c\u308b\u3053\u3068\u304c\u591a\u3044\u3067\u3059\u3002\n",!1,!1,3,B.fd,B.bb,B.bc,null,B.cY,B.dd,B.bb,B.bc,B.cw,B.de,!0,B.df,B.cZ,B.eK)
 B.cE=new A.fK(700)
 B.SU=new A.o(!0,null,null,null,null,null,103,B.cE,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.n=new A.fK(400)
@@ -94416,12 +94416,12 @@ B.oF=new A.Aj(0,"opportunity")
 B.kM=new A.Aj(2,"mandatory")
 B.oG=new A.Aj(3,"endOfText")
 B.Du=new A.M(1,0.9411764705882353,0.9058823529411765,0.8470588235294118,B.h)
-B.IX=s([B.ns,B.Du],t.t_)
-B.Ha=new A.hr(B.bP,B.fC,B.b_,B.IX,null,null)
+B.IY=s([B.ns,B.Du],t.t_)
+B.Ha=new A.hr(B.bP,B.fC,B.b_,B.IY,null,null)
 B.E8=new A.M(1,0.6039215686274509,0.4549019607843137,0.3254901960784314,B.h)
 B.DV=new A.M(1,0.3568627450980392,0.25098039215686274,0.19607843137254902,B.h)
-B.IF=s([B.E8,B.DV],t.t_)
-B.Hb=new A.hr(B.bP,B.fC,B.b_,B.IF,null,null)
+B.IG=s([B.E8,B.DV],t.t_)
+B.Hb=new A.hr(B.bP,B.fC,B.b_,B.IG,null,null)
 B.Hd=new A.pv(B.ef,A.am("pv<eM>"))
 B.He=new A.a9p(1,"drawer")
 B.Hf=new A.ub(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -94430,20 +94430,20 @@ B.Hg=new A.px(1,"titleHeight")
 B.Hh=new A.px(2,"top")
 B.oI=new A.px(3,"center")
 B.Hi=new A.px(4,"bottom")
-B.IZ=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
-B.IC=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
+B.J_=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
+B.ID=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.JN=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
-B.Hm=s([B.IZ,B.IC,B.JN],t.zg)
+B.Hm=s([B.J_,B.ID,B.JN],t.zg)
 B.oJ=s(["text","multiline","number","phone","datetime","emailAddress","url","visiblePassword","name","address","none","webSearch","twitter"],t.s)
 B.HM=s([4,9,14,19],t.t)
-B.Jx=s([137,80,78,71,13,10,26,10],t.Z)
+B.Jy=s([137,80,78,71,13,10,26,10],t.Z)
 B.Gz=new A.mM(0,"png")
 B.GH=new A.jH(B.Gz,!1,0,"png")
-B.Gx=new A.l_(B.Jx,B.GH,0,"png")
-B.Jz=s([71,73,70,56,55,97],t.Z)
-B.Gw=new A.l_(B.Jz,B.hA,1,"gif87a")
-B.IT=s([71,73,70,56,57,97],t.Z)
-B.Gv=new A.l_(B.IT,B.hA,2,"gif89a")
+B.Gx=new A.l_(B.Jy,B.GH,0,"png")
+B.JA=s([71,73,70,56,55,97],t.Z)
+B.Gw=new A.l_(B.JA,B.hA,1,"gif87a")
+B.IU=s([71,73,70,56,57,97],t.Z)
+B.Gv=new A.l_(B.IU,B.hA,2,"gif89a")
 B.Hn=s([255,216,255],t.Z)
 B.GA=new A.mM(2,"jpeg")
 B.GL=new A.jH(B.GA,!1,3,"jpeg")
@@ -94458,10 +94458,10 @@ B.HO=s([B.Gx,B.Gw,B.Gv,B.Gy,B.Gu,B.Gt],A.am("E<l_>"))
 B.mt=new A.Gf(0,"named")
 B.B0=new A.Gf(1,"anonymous")
 B.HX=s([B.mt,B.B0],A.am("E<Gf>"))
-B.IE=s([0.41233895,0.35762064,0.18051042],t.n)
+B.IF=s([0.41233895,0.35762064,0.18051042],t.n)
 B.Im=s([0.2126,0.7152,0.0722],t.n)
-B.JH=s([0.01932141,0.11916382,0.95034478],t.n)
-B.HZ=s([B.IE,B.Im,B.JH],t.zg)
+B.JI=s([0.01932141,0.11916382,0.95034478],t.n)
+B.HZ=s([B.IF,B.Im,B.JI],t.zg)
 B.oK=s([0,4,12,1,5,13,3,7,15],t.t)
 B.YA=new A.h4(0,1)
 B.YF=new A.h4(0.5,1)
@@ -94482,25 +94482,55 @@ B.fn=new A.lK(3,"justify")
 B.aZ=new A.lK(4,"start")
 B.iz=new A.lK(5,"end")
 B.Ia=s([B.bO,B.dX,B.fm,B.fn,B.aZ,B.iz],A.am("E<lK>"))
-B.Iq=s([2,1.13276676],t.n)
+B.Ir=s([2,1.13276676],t.n)
 B.Hr=s([2.18349805,1.20311921],t.n)
-B.Jo=s([2.33888662,1.28698796],t.n)
-B.Jq=s([2.48660575,1.36351941],t.n)
+B.Jp=s([2.33888662,1.28698796],t.n)
+B.Jr=s([2.48660575,1.36351941],t.n)
 B.Ih=s([2.62226596,1.44717976],t.n)
-B.In=s([2.7514899,1.53385819],t.n)
-B.IQ=s([3.36298265,1.98288283],t.n)
-B.Is=s([4.08649929,2.23811846],t.n)
-B.IH=s([4.85481134,2.47563463],t.n)
+B.Io=s([2.7514899,1.53385819],t.n)
+B.IR=s([3.36298265,1.98288283],t.n)
+B.It=s([4.08649929,2.23811846],t.n)
+B.II=s([4.85481134,2.47563463],t.n)
 B.Il=s([5.62945551,2.72948597],t.n)
-B.Ir=s([6.43023796,2.98020421],t.n)
-B.oL=s([B.Iq,B.Hr,B.Jo,B.Jq,B.Ih,B.In,B.IQ,B.Is,B.IH,B.Il,B.Ir],t.zg)
+B.Is=s([6.43023796,2.98020421],t.n)
+B.oL=s([B.Ir,B.Hr,B.Jp,B.Jr,B.Ih,B.Io,B.IR,B.It,B.II,B.Il,B.Is],t.zg)
 B.Id=s([B.k,B.k,B.jC],t.t_)
 B.If=s(["Arial"],t.s)
 B.Ig=s([B.jh,B.ji],A.am("E<xF>"))
 B.Ii=s(["-apple-system","BlinkMacSystemFont"],t.s)
 B.oM=s(["BlinkMacSystemFont"],t.s)
 B.Ik=s([18,15,10,12,15,18,15,12,12],t.n)
-B.Io=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
+B.Be=new A.cq(0.16,0)
+B.ce=s([],t.p)
+B.Ol=new A.fV("/01-title","\u30bf\u30a4\u30c8\u30eb","assets/risukun_super_tenkomori_car/01_title.png","\u300e\u30ea\u30b9\u304f\u3093\u306e \u30b9\u30fc\u30d1\u30fc\u30fb\u3066\u3093\u3053\u3082\u308a\u30fb\u30ab\u30fc\u300f\n\n\u3053\u308c\u306f\u3001\u306f\u308a\u304d\u308a\u3059\u304e\u3066 \u5931\u6557\u3057\u3061\u3083\u3063\u305f\u3001\u30ea\u30b9\u304f\u3093\u306e \u304a\u8a71\u3067\u3059\u3002\n",B.Be,"\u30ea\u30b9\u304f\u3093\u306e\u30b9\u30fc\u30d1\u30fc\u3066\u3093\u3053\u3082\u308a\u30ab\u30fc",B.ce)
+B.Bb=new A.cq(-0.4,0.1)
+B.O6=new A.m(0.465,0.155,0.9,0.644)
+B.Y1=new A.j5("\u3082\u308a\u306e\n\u30ec\u30fc\u30b9\n\u305f\u3044\u304b\u3044",B.O6,86,1.13,!1,null)
+B.Hq=s([B.Y1],t.Ml)
+B.Oi=new A.fV("/01a-race-announcement","\u68ee\u306e\u30ec\u30fc\u30b9\u5927\u4f1a\u3092\u77e5\u308b","assets/risukun_super_tenkomori_car/01a_race_announcement.png","\u4eca\u65e5\u306f \u68ee\u306e\u30ec\u30fc\u30b9\u5927\u4f1a\u3002\n\u30ea\u30b9\u304f\u3093\u306f\u3001\u8ab0\u3088\u308a\u3082\u901f\u3044\u8eca\u3092\u4f5c\u308b\u3053\u3068\u306b\u6c7a\u3081\u307e\u3057\u305f\u3002\n",B.Bb,null,B.Hq)
+B.Bk=new A.cq(0.44,0)
+B.On=new A.fV("/02-race-dream","\u30ec\u30fc\u30b9\u306e\u5922","assets/risukun_super_tenkomori_car/02_race_dream.png","\u30ea\u30b9\u304f\u3093\u306f\u8003\u3048\u307e\u3057\u305f\u3002\n\u300e\u8d70\u3063\u3066\u3044\u308b\u6642\u306b\u3001\u7a7a\u3092\u98db\u3073\u305f\u304f\u306a\u308b\u304b\u3082\uff01\u300f\n\u5927\u304d\u306a\u7fbd\u3092\u3064\u3051\u307e\u3057\u305f\u3002\n",B.Bk,null,B.ce)
+B.Bc=new A.cq(0.03,-0.08)
+B.Om=new A.fV("/03-building","\u8eca\u3092\u3064\u304f\u308b","assets/risukun_super_tenkomori_car/03_building.png","\u300e\u3082\u3057\u3082\u5ddd\u304c\u3042\u3063\u305f\u3089\u3069\u3046\u3057\u3088\u3046\uff1f\u300f\n\u30dc\u30fc\u30c8\u306e\u30aa\u30fc\u30eb\u3082\u3064\u3051\u307e\u3057\u305f\u3002\n\u300e\u3042\u308c\u3082\u3044\u308b\u304b\u3082\u3001\u3053\u308c\u3082\u3044\u308b\u304b\u3082\uff01\u300f\n\u5168\u90e8\u304f\u3063\u3064\u3051\u3066\u3001\u30b9\u30fc\u30d1\u30fc\u30fb\u3066\u3093\u3053\u3082\u308a\u30fb\u30ab\u30fc\u306e\u5b8c\u6210\u3067\u3059\uff01\n",B.Bc,null,B.ce)
+B.Bh=new A.cq(0.15,0.1)
+B.Oj=new A.fV("/04-super-tenkomori-car","\u3066\u3093\u3053\u3082\u308a\u30ab\u30fc\u5b8c\u6210","assets/risukun_super_tenkomori_car/04_super_tenkomori_car.png","\u30ea\u30b9\u304f\u3093\u306f\u5f35\u308a\u5207\u3063\u3066\u30ec\u30fc\u30b9\u5927\u4f1a\u306b\u5411\u304b\u3044\u307e\u3057\u305f\u3002\n\u3044\u3056\u3001\u30ec\u30fc\u30b9\u304c\u30b9\u30bf\u30fc\u30c8\uff01\n",B.Bh,null,B.ce)
+B.Bg=new A.cq(-0.14,0.18)
+B.Of=new A.fV("/05-race-breakdown","\u30ec\u30fc\u30b9\u3067\u6545\u969c","assets/risukun_super_tenkomori_car/05_race_breakdown.png","\u3067\u3082\u2026\n\u300e\u91cd\u305f\u304f\u3066\u9032\u307e\u306a\u3044\u3088\u301c\uff01\u300f\n\u300e\u3042\u3063\uff01\u7fbd\u304c\u6728\u306b\u5f15\u3063\u304b\u304b\u3063\u3061\u3083\u3063\u305f\uff01\u300f\n\n\u30ea\u30b9\u304f\u3093\u306e\u8eca\u306f\u3059\u3050\u306b\u58ca\u308c\u3066\u52d5\u304b\u306a\u304f\u306a\u3063\u3066\u3057\u307e\u3044\u307e\u3057\u305f\u3002\n",B.Bg,null,B.ce)
+B.Bd=new A.cq(0.11,0.03)
+B.Og=new A.fV("/06-owl-doctor","\u30d5\u30af\u30ed\u30a6\u535a\u58eb","assets/risukun_super_tenkomori_car/06_owl_doctor.png",'\u300e\u3048\uff5e\u3093\u3048\uff5e\u3093\uff01\u3053\u3093\u306a\u306b\u3044\u3063\u3071\u3044\u3064\u3051\u305f\u306e\u306b\u3001\u306a\u3093\u3067\u52d5\u304b\u306a\u3044\u3093\u3060\u308d\u3046\u300f\n\u6ce3\u3044\u3066\u3044\u308b\u30ea\u30b9\u304f\u3093\u306e\u3068\u3053\u308d\u306b\u3001\u30d5\u30af\u30ed\u30a6\u535a\u58eb\u304c\u3084\u3063\u3066\u304d\u307e\u3057\u305f\u3002\n\n\u30d5\u30af\u30ed\u30a6\u535a\u58eb \u300e\u30ea\u30b9\u304f\u3093\u3001\u305d\u308c\u306f "\u4eca\u4f7f\u308f\u306a\u3044\u3082\u306e" \u307e\u3067\u3064\u3051\u3066\u3057\u307e\u3063\u305f\u304b\u3089\u3058\u3083\u3088\u300f\n\n\u30ea\u30b9\u304f\u3093 \u300e\u201d\u4eca\u4f7f\u308f\u306a\u3044\u3082\u306e\u201d\uff1f\u300f\n',B.Bd,null,B.ce)
+B.Bj=new A.cq(0.2,-0.31)
+B.Oh=new A.fV("/07-new-car","\u65b0\u3057\u3044\u8eca","assets/risukun_super_tenkomori_car/07_new_car.png","\u30d5\u30af\u30ed\u30a6\u535a\u58eb \u300e\u7a7a\u3092\u98db\u3076\u3069\u3046\u3050\u306f\u3001\u7a7a\u3092\u98db\u3076\u3068\u304d\u306b\u3001\u6d77\u3092\u308f\u305f\u308b\u3069\u3046\u3050\u306f\u3001\u6d77\u3092\u308f\u305f\u308b\u3068\u304d\u306b\u3064\u3051\u308c\u3070\u3044\u3044\u3093\u3058\u3083\u3088\u300f\n\u300e\u201d\u3082\u3057\u304b\u3057\u305f\u3089\u201d\u306f\u3084\u3081\u3066\u3001\u201d\u3044\u307e \u305c\u3063\u305f\u3044 \u3044\u308b\u3082\u306e\u201d\u3060\u3051\u3067 \u3044\u3044\u3093\u3058\u3083\u3088\u300f\n\u300e\u3088\u3057\u3001\u4e00\u7dd2\u306b\u4f5c\u308a\u76f4\u305d\u3046\u300f\n\u30ea\u30b9\u304f\u3093\u306f\u3001\u30d5\u30af\u30ed\u30a6\u535a\u58eb\u3068\u3044\u3063\u3057\u3087\u306b\u3001\u4f59\u8a08\u306a\u3082\u306e\u3092\u5916\u3057\u3066\u4f5c\u308a\u76f4\u3057\u307e\u3057\u305f\u3002\n\u3059\u308b\u3068\u3001\u65b0\u3057\u3044\u8eca\u304c\u30d4\u30ab\u30d4\u30ab\u306b\u898b\u3048\u3066\u304d\u307e\u3057\u305f\u3002\n\n",B.Bj,null,B.ce)
+B.Bi=new A.cq(0.04,-0.33)
+B.Oe=new A.fV("/08-goal","\u30b4\u30fc\u30eb","assets/risukun_super_tenkomori_car/08_goal.png","\u30d3\u30e5\u30fc\u30f3\uff01\n\u8efd\u304f\u306a\u3063\u305f\u30ea\u30b9\u304f\u3093\u306e\u8eca\u306f\u3001\u98a8\u306e\u3088\u3046\u306b\u8d70\u3063\u3066\u3001\u898b\u4e8b\u30b4\u30fc\u30eb\u3067\u304d\u307e\u3057\u305f\uff01\n",B.Bi,null,B.ce)
+B.Bf=new A.cq(-0.03,0.01)
+B.O3=new A.m(0.25,0.78,0.75,0.91)
+B.Y4=new A.j5("\u307e\u305f\u306d\uff01",B.O3,53,1,!0,null)
+B.O9=new A.m(0.25,0.886,0.75,0.976)
+B.XZ=new A.j5("\u304a\u308f\u308a",B.O9,34,1,!0,null)
+B.Iu=s([B.Y4,B.XZ],t.Ml)
+B.Ok=new A.fV("/10-ending","\u304a\u3057\u307e\u3044",u.W,"\u3042\u308c\u3082\u3053\u308c\u3082\u3068\u6b32\u5f35\u308b\u3068\u3001\u3084\u308a\u305f\u3044\u3053\u3068\u307e\u3067\u51fa\u6765\u306a\u304f\u306a\u3063\u3066\u3057\u307e\u3044\u307e\u3059\u3002\n\n\u307f\u3093\u306a\u3082\u300c\u4eca\u3084\u308b\u3053\u3068\u300d\u3068\u300c\u5f8c\u3067\u3044\u3044\u3053\u3068\u300d\u3092\u5206\u3051\u3066\u8003\u3048\u3066\u307f\u3066\u306d\u3002\n\u304a\u3057\u307e\u3044\n",B.Bf,null,B.Iu)
+B.In=s([B.Ol,B.Oi,B.On,B.Om,B.Oj,B.Of,B.Og,B.Oh,B.Oe,B.Ok],A.am("E<fV>"))
+B.Ip=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
 B.oX=new A.iJ("en",null,"US")
 B.hG=s([B.oX],t.ss)
 B.oN=s([0,41,61,101,131,181,251,301,360],t.n)
@@ -94512,36 +94542,36 @@ B.Yo=new A.lZ(8,0.12)
 B.Yn=new A.lZ(12,0.14)
 B.oO=s([B.Ym,B.Yr,B.Yp,B.Yq,B.Yo,B.Yn],A.am("E<lZ>"))
 B.oP=s([0,21,51,121,151,191,271,321,360],t.n)
-B.IB=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
+B.IC=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
 B.Bz=new A.Jc(2,"outer")
 B.nh=new A.M(0.09803921568627451,0,0,0,B.h)
 B.f=new A.h(0,0)
 B.BQ=new A.dj(0.2,B.Bz,B.nh,B.f,11)
-B.ID=s([B.BQ],t.sq)
+B.IE=s([B.BQ],t.sq)
 B.zW=new A.CO(0,"left")
 B.zX=new A.CO(1,"right")
-B.IG=s([B.zW,B.zX],A.am("E<CO>"))
+B.IH=s([B.zW,B.zX],A.am("E<CO>"))
 B.U=new A.D0(0,"upstream")
-B.II=s([B.U,B.j],A.am("E<D0>"))
+B.IJ=s([B.U,B.j],A.am("E<D0>"))
 B.a3=new A.D4(0,"rtl")
 B.K=new A.D4(1,"ltr")
 B.kO=s([B.a3,B.K],A.am("E<D4>"))
 B.CY=new A.t0(0,"auto")
 B.CZ=new A.t0(1,"full")
 B.D_=new A.t0(2,"chromium")
-B.IN=s([B.CY,B.CZ,B.D_],A.am("E<t0>"))
+B.IO=s([B.CY,B.CZ,B.D_],A.am("E<t0>"))
 B.e6=new A.j8(0,"leading")
 B.bF=new A.j8(1,"title")
 B.cT=new A.j8(2,"subtitle")
 B.fy=new A.j8(3,"trailing")
-B.IP=s([B.e6,B.bF,B.cT,B.fy],A.am("E<j8>"))
-B.IS=s([1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1],t.n)
+B.IQ=s([B.e6,B.bF,B.cT,B.fy],A.am("E<j8>"))
+B.IT=s([1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1],t.n)
 B.VW=new A.h1(0,"system")
 B.iG=new A.h1(1,"light")
 B.m3=new A.h1(2,"dark")
-B.IU=s([B.VW,B.iG,B.m3],A.am("E<h1>"))
+B.IV=s([B.VW,B.iG,B.m3],A.am("E<h1>"))
 B.aJ=new A.f3(1,"fuchsia")
-B.IV=s([B.T,B.aJ,B.z,B.aB,B.aj,B.aC],A.am("E<f3>"))
+B.IW=s([B.T,B.aJ,B.z,B.aB,B.aj,B.aC],A.am("E<f3>"))
 B.AD=new A.w3(0,"topLeft")
 B.AG=new A.w3(3,"bottomRight")
 B.Yh=new A.lY(B.AD,B.AG)
@@ -94550,52 +94580,51 @@ B.AE=new A.w3(1,"topRight")
 B.AF=new A.w3(2,"bottomLeft")
 B.Yi=new A.lY(B.AE,B.AF)
 B.Yj=new A.lY(B.AF,B.AE)
-B.IW=s([B.Yh,B.Yk,B.Yi,B.Yj],A.am("E<lY>"))
-B.J_=s([35,30,20,25,30,35,30,25,25],t.n)
-B.J2=s(["click","scroll"],t.s)
+B.IX=s([B.Yh,B.Yk,B.Yi,B.Yj],A.am("E<lY>"))
+B.J0=s([35,30,20,25,30,35,30,25,25],t.n)
+B.J3=s(["click","scroll"],t.s)
 B.jo=new A.rQ()
 B.ia=new A.P1(1,"page")
 B.ib=new A.ep(B.ba,B.ia)
-B.J3=s([B.jo,B.ib],A.am("E<aQ>"))
-B.Ji=s([],t.QP)
+B.J4=s([B.jo,B.ib],A.am("E<aQ>"))
+B.Jj=s([],t.QP)
 B.oT=s([],A.am("E<aYK>"))
-B.Ja=s([],t.D)
+B.Jb=s([],t.D)
 B.oR=s([],A.am("E<aZc>"))
-B.Jg=s([],t.fJ)
-B.J9=s([],t.ER)
-B.Jb=s([],t.NL)
-B.Jc=s([],t.tc)
+B.Jh=s([],t.fJ)
+B.Ja=s([],t.ER)
+B.Jc=s([],t.NL)
+B.Jd=s([],t.tc)
 B.hI=s([],t.jl)
-B.Jk=s([],t.wi)
-B.Je=s([],A.am("E<eK<@>>"))
+B.Jl=s([],t.wi)
+B.Jf=s([],A.am("E<eK<@>>"))
 B.kP=s([],t.AO)
-B.Jj=s([],t.yo)
+B.Jk=s([],t.yo)
 B.ac=s([],t.i3)
 B.kR=s([],t.K1)
-B.Jd=s([],t.D1)
+B.Je=s([],t.D1)
 B.hH=s([],t.QF)
-B.J8=s([],t.Lx)
-B.Jh=s([],t.AS)
-B.ce=s([],t.p)
-B.Jl=s([],A.am("E<ft>"))
-B.Jf=s([],t.n)
-B.J6=s([],t.t)
+B.J9=s([],t.Lx)
+B.Ji=s([],t.AS)
+B.Jm=s([],A.am("E<ft>"))
+B.Jg=s([],t.n)
+B.J7=s([],t.t)
 B.oU=s([],t.ee)
-B.J7=s([],t.XS)
+B.J8=s([],t.XS)
 B.M1=new A.h(0,2)
 B.BP=new A.dj(0.75,B.aM,B.nh,B.M1,1.5)
-B.Jr=s([B.BP],t.sq)
+B.Js=s([B.BP],t.sq)
 B.E_=new A.M(1,1,0.9764705882352941,0.9058823529411765,B.h)
 B.zr=new A.lB(B.E_,B.f,3)
-B.Ju=s([B.zr,B.zr],t.kO)
+B.Jv=s([B.zr,B.zr],t.kO)
 B.eQ=s([B.ct,B.bQ,B.fD,B.fE,B.jg],t.QP)
-B.Jy=s(["page-turn.mp3","drawing-on-paper.mp3"],t.s)
+B.Jz=s(["page-turn.mp3","drawing-on-paper.mp3"],t.s)
 B.I3=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
-B.J4=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
+B.J5=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
 B.Ij=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
-B.JC=s([B.I3,B.J4,B.Ij],t.zg)
-B.JD=s([45,95,45,20,45,90,45,45,45],t.n)
-B.JE=s([120,120,20,45,20,15,20,120,120],t.n)
+B.JD=s([B.I3,B.J5,B.Ij],t.zg)
+B.JE=s([45,95,45,20,45,90,45,45,45],t.n)
+B.JF=s([120,120,20,45,20,15,20,120,120],t.n)
 B.dA=new A.hv(0,"controlModifier")
 B.dB=new A.hv(1,"shiftModifier")
 B.dC=new A.hv(2,"altModifier")
@@ -94607,44 +94636,15 @@ B.le=new A.hv(7,"functionModifier")
 B.uY=new A.hv(8,"symbolModifier")
 B.oV=s([B.dA,B.dB,B.dC,B.dD,B.lb,B.lc,B.ld,B.le,B.uY],A.am("E<hv>"))
 B.kS=s([!0,!1],t.HZ)
-B.JI=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
+B.JJ=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
 B.kJ=new A.fK(100)
 B.FP=new A.fK(200)
 B.FQ=new A.fK(300)
 B.FR=new A.fK(600)
 B.FS=new A.fK(800)
 B.om=new A.fK(900)
-B.JK=s([B.kJ,B.FP,B.FQ,B.n,B.W,B.FR,B.cE,B.FS,B.om],A.am("E<fK>"))
-B.JL=s([0.015176349177441876,0.045529047532325624,0.07588174588720938,0.10623444424209313,0.13658714259697685,0.16693984095186062,0.19729253930674434,0.2276452376616281,0.2579979360165119,0.28835063437139563,0.3188300904430532,0.350925934958123,0.3848314933096426,0.42057480301049466,0.458183274052838,0.4976837250274023,0.5391024159806381,0.5824650784040898,0.6277969426914107,0.6751227633498623,0.7244668422128921,0.775853049866786,0.829304845476233,0.8848452951698498,0.942497089126609,1.0022825574869039,1.0642236851973577,1.1283421258858297,1.1946592148522128,1.2631959812511864,1.3339731595349034,1.407011200216447,1.4823302800086415,1.5599503113873272,1.6398909516233677,1.7221716113234105,1.8068114625156377,1.8938294463134073,1.9832442801866852,2.075074464868551,2.1693382909216234,2.2660538449872063,2.36523901573795,2.4669114995532007,2.5710888059345764,2.6777882626779785,2.7870270208169257,2.898822059350997,3.0131901897720907,3.1301480604002863,3.2497121605402226,3.3718988244681087,3.4967242352587946,3.624204428461639,3.754355295633311,3.887192587735158,4.022731918402185,4.160988767090289,4.301978482107941,4.445716283538092,4.592217266055746,4.741496401646282,4.893568542229298,5.048448422192488,5.20615066083972,5.3666897647573375,5.5300801301023865,5.696336044816294,5.865471690767354,6.037501145825082,6.212438385869475,6.390297286737924,6.571091626112461,6.7548350853498045,6.941541251256611,7.131223617812143,7.323895587840543,7.5195704746346665,7.7182615035334345,7.919981813454504,8.124744458384042,8.332562408825165,8.543448553206703,8.757415699253682,8.974476575321063,9.194643831691977,9.417930041841839,9.644347703669503,9.873909240696694,10.106627003236781,10.342513269534024,10.58158024687427,10.8238400726681,11.069304815507364,11.317986476196008,11.569896988756009,11.825048221409341,12.083451977536606,12.345119996613247,12.610063955123938,12.878295467455942,13.149826086772048,13.42466730586372,13.702830557985108,13.984327217668513,14.269168601521828,14.55736596900856,14.848930523210871,15.143873411576273,15.44220572664832,15.743938506781891,16.04908273684337,16.35764934889634,16.66964922287304,16.985093187232053,17.30399201960269,17.62635644741625,17.95219714852476,18.281524751807332,18.614349837764564,18.95068293910138,19.290534541298456,19.633915083172692,19.98083495742689,20.331304511189067,20.685334046541502,21.042933821039977,21.404114048223256,21.76888489811322,22.137256497705877,22.50923893145328,22.884842241736916,23.264076429332462,23.6469514538663,24.033477234264016,24.42366364919083,24.817520537484558,25.21505769858089,25.61628489293138,26.021211842414342,26.429848230738664,26.842203703840827,27.258287870275353,27.678110301598522,28.10168053274597,28.529008062403893,28.96010235337422,29.39497283293396,29.83362889318845,30.276079891419332,30.722335150426627,31.172403958865512,31.62629557157785,32.08401920991837,32.54558406207592,33.010999283389665,33.4802739966603,33.953417292456834,34.430438229418264,34.911345834551085,35.39614910352207,35.88485700094671,36.37747846067349,36.87402238606382,37.37449765026789,37.87891309649659,38.38727753828926,38.89959975977785,39.41588851594697,39.93615253289054,40.460400508064545,40.98864111053629,41.520882981230194,42.05713473317016,42.597404951718396,43.141702194811224,43.6900349931913,44.24241185063697,44.798841244188324,45.35933162437017,45.92389141541209,46.49252901546552,47.065252796817916,47.64207110610409,48.22299226451468,48.808024568002054,49.3971762874833,49.9904556690408,50.587870934119984,51.189430279724725,51.79514187861014,52.40501387947288,53.0190544071392,53.637271562750364,54.259673423945976,54.88626804504493,55.517063457223934,56.15206766869424,56.79128866487574,57.43473440856916,58.08241284012621,58.734331877617365,59.39049941699807,60.05092333227251,60.715611475655585,61.38457167773311,62.057811747619894,62.7353394731159,63.417162620860914,64.10328893648692,64.79372614476921,65.48848194977529,66.18756403501224,66.89098006357258,67.59873767827808,68.31084450182222,69.02730813691093,69.74813616640164,70.47333615344107,71.20291564160104,71.93688215501312,72.67524319850172,73.41800625771542,74.16517879925733,74.9167682708136,75.67278210128072,76.43322770089146,77.1981124613393,77.96744375590167,78.74122893956174,79.51947534912904,80.30219030335869,81.08938110306934,81.88105503125999,82.67721935322541,83.4778813166706,84.28304815182372,85.09272707154808,85.90692527145302,86.72564993000343,87.54890820862819,88.3767072518277,89.2090541872801,90.04595612594655,90.88742016217518,91.73345337380438,92.58406282226491,93.43925555268066,94.29903859396902,95.16341895893969,96.03240364439274,96.9059996312159,97.78421388448044,98.6670533535366,99.55452497210776],t.n)
-B.Be=new A.cq(0.16,0)
-B.Ok=new A.fV("/01-title","\u30bf\u30a4\u30c8\u30eb","assets/risukun_super_tenkomori_car/01_title.png","\u300e\u30ea\u30b9\u304f\u3093\u306e \u30b9\u30fc\u30d1\u30fc\u30fb\u3066\u3093\u3053\u3082\u308a\u30fb\u30ab\u30fc\u300f\n\n\u3053\u308c\u306f\u3001\u306f\u308a\u304d\u308a\u3059\u304e\u3066 \u5931\u6557\u3057\u3061\u3083\u3063\u305f\u3001\u30ea\u30b9\u304f\u3093\u306e \u304a\u8a71\u3067\u3059\u3002\n",B.Be,"\u30ea\u30b9\u304f\u3093\u306e\u30b9\u30fc\u30d1\u30fc\u3066\u3093\u3053\u3082\u308a\u30ab\u30fc",B.ce)
-B.Bb=new A.cq(-0.4,0.1)
-B.O6=new A.m(0.465,0.155,0.9,0.644)
-B.Y1=new A.j5("\u3082\u308a\u306e\n\u30ec\u30fc\u30b9\n\u305f\u3044\u304b\u3044",B.O6,86,1.13,!1,null)
-B.Hq=s([B.Y1],t.Ml)
-B.Oi=new A.fV("/01a-race-announcement","\u68ee\u306e\u30ec\u30fc\u30b9\u5927\u4f1a\u3092\u77e5\u308b","assets/risukun_super_tenkomori_car/01a_race_announcement.png","\u4eca\u65e5\u306f \u68ee\u306e\u30ec\u30fc\u30b9\u5927\u4f1a\u3002\n\u30ea\u30b9\u304f\u3093\u306f\u3001\u8ab0\u3088\u308a\u3082\u901f\u3044\u8eca\u3092\u4f5c\u308b\u3053\u3068\u306b\u6c7a\u3081\u307e\u3057\u305f\u3002\n",B.Bb,null,B.Hq)
-B.Bk=new A.cq(0.44,0)
-B.On=new A.fV("/02-race-dream","\u30ec\u30fc\u30b9\u306e\u5922","assets/risukun_super_tenkomori_car/02_race_dream.png","\u30ea\u30b9\u304f\u3093\u306f\u8003\u3048\u307e\u3057\u305f\u3002\n\u300e\u8d70\u3063\u3066\u3044\u308b\u6642\u306b\u3001\u7a7a\u3092\u98db\u3073\u305f\u304f\u306a\u308b\u304b\u3082\uff01\u300f\n\u5927\u304d\u306a\u7fbd\u3092\u3064\u3051\u307e\u3057\u305f\u3002\n",B.Bk,null,B.ce)
-B.Bc=new A.cq(0.03,-0.08)
-B.Ol=new A.fV("/03-building","\u8eca\u3092\u3064\u304f\u308b","assets/risukun_super_tenkomori_car/03_building.png","\u300e\u3082\u3057\u3082\u5ddd\u304c\u3042\u3063\u305f\u3089\u3069\u3046\u3057\u3088\u3046\uff1f\u300f\n\u30dc\u30fc\u30c8\u306e\u30aa\u30fc\u30eb\u3082\u3064\u3051\u307e\u3057\u305f\u3002\n\u300e\u3042\u308c\u3082\u3044\u308b\u304b\u3082\u3001\u3053\u308c\u3082\u3044\u308b\u304b\u3082\uff01\u300f\n\u5168\u90e8\u304f\u3063\u3064\u3051\u3066\u3001\u30b9\u30fc\u30d1\u30fc\u30fb\u3066\u3093\u3053\u3082\u308a\u30fb\u30ab\u30fc\u306e\u5b8c\u6210\u3067\u3059\uff01\n",B.Bc,null,B.ce)
-B.Bh=new A.cq(0.15,0.1)
-B.Oj=new A.fV("/04-super-tenkomori-car","\u3066\u3093\u3053\u3082\u308a\u30ab\u30fc\u5b8c\u6210","assets/risukun_super_tenkomori_car/04_super_tenkomori_car.png","\u30ea\u30b9\u304f\u3093\u306f\u5f35\u308a\u5207\u3063\u3066\u30ec\u30fc\u30b9\u5927\u4f1a\u306b\u5411\u304b\u3044\u307e\u3057\u305f\u3002\n\u3044\u3056\u3001\u30ec\u30fc\u30b9\u304c\u30b9\u30bf\u30fc\u30c8\uff01\n",B.Bh,null,B.ce)
-B.Bg=new A.cq(-0.14,0.18)
-B.Of=new A.fV("/05-race-breakdown","\u30ec\u30fc\u30b9\u3067\u6545\u969c","assets/risukun_super_tenkomori_car/05_race_breakdown.png","\u3067\u3082\u2026\n\u300e\u91cd\u305f\u304f\u3066\u9032\u307e\u306a\u3044\u3088\u301c\uff01\u300f\n\u300e\u3042\u3063\uff01\u7fbd\u304c\u6728\u306b\u5f15\u3063\u304b\u304b\u3063\u3061\u3083\u3063\u305f\uff01\u300f\n\n\u30ea\u30b9\u304f\u3093\u306e\u8eca\u306f\u3059\u3050\u306b\u58ca\u308c\u3066\u52d5\u304b\u306a\u304f\u306a\u3063\u3066\u3057\u307e\u3044\u307e\u3057\u305f\u3002\n",B.Bg,null,B.ce)
-B.Bd=new A.cq(0.11,0.03)
-B.Oh=new A.fV("/06-owl-doctor","\u30d5\u30af\u30ed\u30a6\u535a\u58eb","assets/risukun_super_tenkomori_car/06_owl_doctor.png",'\u300e\u3048\uff5e\u3093\u3048\uff5e\u3093\uff01\u3053\u3093\u306a\u306b\u3044\u3063\u3071\u3044\u3064\u3051\u305f\u306e\u306b\u3001\u306a\u3093\u3067\u52d5\u304b\u306a\u3044\u3093\u3060\u308d\u3046\u300f\n\u6ce3\u3044\u3066\u3044\u308b\u30ea\u30b9\u304f\u3093\u306e\u3068\u3053\u308d\u306b\u3001\u30d5\u30af\u30ed\u30a6\u535a\u58eb\u304c\u3084\u3063\u3066\u304d\u307e\u3057\u305f\u3002\n\n\u30d5\u30af\u30ed\u30a6\u535a\u58eb \u300e\u30ea\u30b9\u304f\u3093\u3001\u305d\u308c\u306f "\u4eca\u4f7f\u308f\u306a\u3044\u3082\u306e" \u307e\u3067\u3064\u3051\u3066\u3057\u307e\u3063\u305f\u304b\u3089\u3058\u3083\u3088\u300f\n\n\u30ea\u30b9\u304f\u3093 \u300e\u201d\u4eca\u4f7f\u308f\u306a\u3044\u3082\u306e\u201d\uff1f\u300f\n',B.Bd,null,B.ce)
-B.Bj=new A.cq(0.2,-0.31)
-B.Om=new A.fV("/07-new-car","\u65b0\u3057\u3044\u8eca","assets/risukun_super_tenkomori_car/07_new_car.png","\u30d5\u30af\u30ed\u30a6\u535a\u58eb \u300e\u7a7a\u3092\u98db\u3076\u3069\u3046\u3050\u306f\u3001\u7a7a\u3092\u98db\u3076\u3068\u304d\u306b\u3001\u6d77\u3092\u308f\u305f\u308b\u3069\u3046\u3050\u306f\u3001\u6d77\u3092\u308f\u305f\u308b\u3068\u304d\u306b\u3064\u3051\u308c\u3070\u3044\u3044\u3093\u3058\u3083\u3088\u300f\n\u300e\u201d\u3082\u3057\u304b\u3057\u305f\u3089\u201d\u306f\u3084\u3081\u3066\u3001\u201d\u3044\u307e \u305c\u3063\u305f\u3044 \u3044\u308b\u3082\u306e\u201d\u3060\u3051\u3067 \u3044\u3044\u3093\u3058\u3083\u3088\u300f\n\u300e\u3088\u3057\u3001\u4e00\u7dd2\u306b\u4f5c\u308a\u76f4\u305d\u3046\u300f\n\u30ea\u30b9\u304f\u3093\u306f\u3001\u30d5\u30af\u30ed\u30a6\u535a\u58eb\u3068\u3044\u3063\u3057\u3087\u306b\u3001\u4f59\u8a08\u306a\u3082\u306e\u3092\u5916\u3057\u3066\u4f5c\u308a\u76f4\u3057\u307e\u3057\u305f\u3002\n\u3059\u308b\u3068\u3001\u65b0\u3057\u3044\u8eca\u304c\u30d4\u30ab\u30d4\u30ab\u306b\u898b\u3048\u3066\u304d\u307e\u3057\u305f\u3002\n\u30d3\u30e5\u30fc\u30f3\uff01\n",B.Bj,null,B.ce)
-B.Bi=new A.cq(0.04,-0.33)
-B.Oe=new A.fV("/08-goal","\u30b4\u30fc\u30eb","assets/risukun_super_tenkomori_car/08_goal.png","\u8efd\u304f\u306a\u3063\u305f\u30ea\u30b9\u304f\u3093\u306e\u8eca\u306f\u3001\u98a8\u306e\u3088\u3046\u306b\u8d70\u3063\u3066\u3001\u898b\u4e8b\u30b4\u30fc\u30eb\u3067\u304d\u307e\u3057\u305f\uff01\n",B.Bi,null,B.ce)
-B.Bf=new A.cq(-0.03,0.01)
-B.O3=new A.m(0.25,0.78,0.75,0.91)
-B.Y4=new A.j5("\u307e\u305f\u306d\uff01",B.O3,53,1,!0,null)
-B.O9=new A.m(0.25,0.886,0.75,0.976)
-B.XZ=new A.j5("\u304a\u308f\u308a",B.O9,34,1,!0,null)
-B.It=s([B.Y4,B.XZ],t.Ml)
-B.Og=new A.fV("/10-ending","\u304a\u3057\u307e\u3044",u.W,"\u3042\u308c\u3082\u3053\u308c\u3082\u3068\u6b32\u5f35\u308b\u3068\u3001\u3084\u308a\u305f\u3044\u3053\u3068\u307e\u3067\u51fa\u6765\u306a\u304f\u306a\u3063\u3066\u3057\u307e\u3044\u307e\u3059\u3002\n\n\u307f\u3093\u306a\u3082\u300c\u4eca\u3084\u308b\u3053\u3068\u300d\u3068\u300c\u5f8c\u3067\u3044\u3044\u3053\u3068\u300d\u3092\u5206\u3051\u3066\u8003\u3048\u3066\u307f\u3066\u306d\u3002\n\u307e\u305f\u306d\uff01\n\u304a\u308f\u308a\u3002\n",B.Bf,null,B.It)
-B.JM=s([B.Ok,B.Oi,B.On,B.Ol,B.Oj,B.Of,B.Oh,B.Om,B.Oe,B.Og],A.am("E<fV>"))
+B.JL=s([B.kJ,B.FP,B.FQ,B.n,B.W,B.FR,B.cE,B.FS,B.om],A.am("E<fK>"))
+B.JM=s([0.015176349177441876,0.045529047532325624,0.07588174588720938,0.10623444424209313,0.13658714259697685,0.16693984095186062,0.19729253930674434,0.2276452376616281,0.2579979360165119,0.28835063437139563,0.3188300904430532,0.350925934958123,0.3848314933096426,0.42057480301049466,0.458183274052838,0.4976837250274023,0.5391024159806381,0.5824650784040898,0.6277969426914107,0.6751227633498623,0.7244668422128921,0.775853049866786,0.829304845476233,0.8848452951698498,0.942497089126609,1.0022825574869039,1.0642236851973577,1.1283421258858297,1.1946592148522128,1.2631959812511864,1.3339731595349034,1.407011200216447,1.4823302800086415,1.5599503113873272,1.6398909516233677,1.7221716113234105,1.8068114625156377,1.8938294463134073,1.9832442801866852,2.075074464868551,2.1693382909216234,2.2660538449872063,2.36523901573795,2.4669114995532007,2.5710888059345764,2.6777882626779785,2.7870270208169257,2.898822059350997,3.0131901897720907,3.1301480604002863,3.2497121605402226,3.3718988244681087,3.4967242352587946,3.624204428461639,3.754355295633311,3.887192587735158,4.022731918402185,4.160988767090289,4.301978482107941,4.445716283538092,4.592217266055746,4.741496401646282,4.893568542229298,5.048448422192488,5.20615066083972,5.3666897647573375,5.5300801301023865,5.696336044816294,5.865471690767354,6.037501145825082,6.212438385869475,6.390297286737924,6.571091626112461,6.7548350853498045,6.941541251256611,7.131223617812143,7.323895587840543,7.5195704746346665,7.7182615035334345,7.919981813454504,8.124744458384042,8.332562408825165,8.543448553206703,8.757415699253682,8.974476575321063,9.194643831691977,9.417930041841839,9.644347703669503,9.873909240696694,10.106627003236781,10.342513269534024,10.58158024687427,10.8238400726681,11.069304815507364,11.317986476196008,11.569896988756009,11.825048221409341,12.083451977536606,12.345119996613247,12.610063955123938,12.878295467455942,13.149826086772048,13.42466730586372,13.702830557985108,13.984327217668513,14.269168601521828,14.55736596900856,14.848930523210871,15.143873411576273,15.44220572664832,15.743938506781891,16.04908273684337,16.35764934889634,16.66964922287304,16.985093187232053,17.30399201960269,17.62635644741625,17.95219714852476,18.281524751807332,18.614349837764564,18.95068293910138,19.290534541298456,19.633915083172692,19.98083495742689,20.331304511189067,20.685334046541502,21.042933821039977,21.404114048223256,21.76888489811322,22.137256497705877,22.50923893145328,22.884842241736916,23.264076429332462,23.6469514538663,24.033477234264016,24.42366364919083,24.817520537484558,25.21505769858089,25.61628489293138,26.021211842414342,26.429848230738664,26.842203703840827,27.258287870275353,27.678110301598522,28.10168053274597,28.529008062403893,28.96010235337422,29.39497283293396,29.83362889318845,30.276079891419332,30.722335150426627,31.172403958865512,31.62629557157785,32.08401920991837,32.54558406207592,33.010999283389665,33.4802739966603,33.953417292456834,34.430438229418264,34.911345834551085,35.39614910352207,35.88485700094671,36.37747846067349,36.87402238606382,37.37449765026789,37.87891309649659,38.38727753828926,38.89959975977785,39.41588851594697,39.93615253289054,40.460400508064545,40.98864111053629,41.520882981230194,42.05713473317016,42.597404951718396,43.141702194811224,43.6900349931913,44.24241185063697,44.798841244188324,45.35933162437017,45.92389141541209,46.49252901546552,47.065252796817916,47.64207110610409,48.22299226451468,48.808024568002054,49.3971762874833,49.9904556690408,50.587870934119984,51.189430279724725,51.79514187861014,52.40501387947288,53.0190544071392,53.637271562750364,54.259673423945976,54.88626804504493,55.517063457223934,56.15206766869424,56.79128866487574,57.43473440856916,58.08241284012621,58.734331877617365,59.39049941699807,60.05092333227251,60.715611475655585,61.38457167773311,62.057811747619894,62.7353394731159,63.417162620860914,64.10328893648692,64.79372614476921,65.48848194977529,66.18756403501224,66.89098006357258,67.59873767827808,68.31084450182222,69.02730813691093,69.74813616640164,70.47333615344107,71.20291564160104,71.93688215501312,72.67524319850172,73.41800625771542,74.16517879925733,74.9167682708136,75.67278210128072,76.43322770089146,77.1981124613393,77.96744375590167,78.74122893956174,79.51947534912904,80.30219030335869,81.08938110306934,81.88105503125999,82.67721935322541,83.4778813166706,84.28304815182372,85.09272707154808,85.90692527145302,86.72564993000343,87.54890820862819,88.3767072518277,89.2090541872801,90.04595612594655,90.88742016217518,91.73345337380438,92.58406282226491,93.43925555268066,94.29903859396902,95.16341895893969,96.03240364439274,96.9059996312159,97.78421388448044,98.6670533535366,99.55452497210776],t.n)
 B.NR=new A.aj(0.7078,8.3194)
 B.NK=new A.aj(0.7895,2.4523)
 B.O1=new A.aj(0.8379,1.8528)
@@ -95202,68 +95202,68 @@ B.HS=s([54,null,null,8589935158],t.Z)
 B.HT=s([55,null,null,8589935159],t.Z)
 B.HU=s([56,null,null,8589935160],t.Z)
 B.HW=s([57,null,null,8589935161],t.Z)
-B.IJ=s([8589934852,8589934852,8589934853,null],t.Z)
+B.IK=s([8589934852,8589934852,8589934853,null],t.Z)
 B.Hu=s([4294967555,null,4294967555,null],t.Z)
 B.Hv=s([4294968065,null,null,8589935154],t.Z)
 B.Hw=s([4294968066,null,null,8589935156],t.Z)
 B.Hx=s([4294968067,null,null,8589935158],t.Z)
 B.Hy=s([4294968068,null,null,8589935160],t.Z)
 B.HD=s([4294968321,null,null,8589935157],t.Z)
-B.IK=s([8589934848,8589934848,8589934849,null],t.Z)
+B.IL=s([8589934848,8589934848,8589934849,null],t.Z)
 B.Ht=s([4294967423,null,null,8589935150],t.Z)
 B.Hz=s([4294968069,null,null,8589935153],t.Z)
 B.Hs=s([4294967309,null,null,8589935117],t.Z)
 B.HA=s([4294968070,null,null,8589935159],t.Z)
 B.HE=s([4294968327,null,null,8589935152],t.Z)
-B.IL=s([8589934854,8589934854,8589934855,null],t.Z)
+B.IM=s([8589934854,8589934854,8589934855,null],t.Z)
 B.HB=s([4294968071,null,null,8589935155],t.Z)
 B.HC=s([4294968072,null,null,8589935161],t.Z)
-B.IM=s([8589934850,8589934850,8589934851,null],t.Z)
-B.uS=new A.da(["*",B.HF,"+",B.HG,"-",B.HH,".",B.HI,"/",B.HJ,"0",B.HK,"1",B.HL,"2",B.HN,"3",B.HP,"4",B.HQ,"5",B.HR,"6",B.HS,"7",B.HT,"8",B.HU,"9",B.HW,"Alt",B.IJ,"AltGraph",B.Hu,"ArrowDown",B.Hv,"ArrowLeft",B.Hw,"ArrowRight",B.Hx,"ArrowUp",B.Hy,"Clear",B.HD,"Control",B.IK,"Delete",B.Ht,"End",B.Hz,"Enter",B.Hs,"Home",B.HA,"Insert",B.HE,"Meta",B.IL,"PageDown",B.HB,"PageUp",B.HC,"Shift",B.IM],A.am("da<l,T<v?>>"))
+B.IN=s([8589934850,8589934850,8589934851,null],t.Z)
+B.uS=new A.da(["*",B.HF,"+",B.HG,"-",B.HH,".",B.HI,"/",B.HJ,"0",B.HK,"1",B.HL,"2",B.HN,"3",B.HP,"4",B.HQ,"5",B.HR,"6",B.HS,"7",B.HT,"8",B.HU,"9",B.HW,"Alt",B.IK,"AltGraph",B.Hu,"ArrowDown",B.Hv,"ArrowLeft",B.Hw,"ArrowRight",B.Hx,"ArrowUp",B.Hy,"Clear",B.HD,"Control",B.IL,"Delete",B.Ht,"End",B.Hz,"Enter",B.Hs,"Home",B.HA,"Insert",B.HE,"Meta",B.IM,"PageDown",B.HB,"PageUp",B.HC,"Shift",B.IN],A.am("da<l,T<v?>>"))
 B.HV=s([B.p3,null,null,B.l4],t.L)
-B.Jm=s([B.up,null,null,B.l5],t.L)
-B.Ip=s([B.uq,null,null,B.l6],t.L)
-B.IO=s([B.l3,null,null,B.ci],t.L)
+B.Jn=s([B.up,null,null,B.l5],t.L)
+B.Iq=s([B.uq,null,null,B.l6],t.L)
+B.IP=s([B.l3,null,null,B.ci],t.L)
 B.Hj=s([B.ur,null,null,B.l7],t.L)
-B.JA=s([B.us,null,null,B.hM],t.L)
-B.Jw=s([B.ut,null,null,B.dv],t.L)
+B.JB=s([B.us,null,null,B.hM],t.L)
+B.Jx=s([B.ut,null,null,B.dv],t.L)
 B.I2=s([B.uu,null,null,B.cj],t.L)
-B.JG=s([B.uv,null,null,B.dw],t.L)
-B.Jv=s([B.uw,null,null,B.ck],t.L)
+B.JH=s([B.uv,null,null,B.dw],t.L)
+B.Jw=s([B.uw,null,null,B.ck],t.L)
 B.I0=s([B.ux,null,null,B.hN],t.L)
 B.Ho=s([B.uy,null,null,B.cl],t.L)
 B.Ic=s([B.uz,null,null,B.dx],t.L)
-B.Jn=s([B.uA,null,null,B.cm],t.L)
-B.Jp=s([B.uB,null,null,B.dy],t.L)
+B.Jo=s([B.uA,null,null,B.cm],t.L)
+B.Jq=s([B.uB,null,null,B.dy],t.L)
 B.I4=s([B.dp,B.dp,B.eX,null],t.L)
-B.JB=s([B.eT,null,B.eT,null],t.L)
-B.Iu=s([B.bw,null,null,B.cj],t.L)
-B.Iv=s([B.bp,null,null,B.ck],t.L)
-B.Iw=s([B.bq,null,null,B.cl],t.L)
-B.JF=s([B.bx,null,null,B.cm],t.L)
-B.Js=s([B.kW,null,null,B.hN],t.L)
+B.JC=s([B.eT,null,B.eT,null],t.L)
+B.Iv=s([B.bw,null,null,B.cj],t.L)
+B.Iw=s([B.bp,null,null,B.ck],t.L)
+B.Ix=s([B.bq,null,null,B.cl],t.L)
+B.JG=s([B.bx,null,null,B.cm],t.L)
+B.Jt=s([B.kW,null,null,B.hN],t.L)
 B.I5=s([B.dn,B.dn,B.eW,null],t.L)
-B.J0=s([B.aH,null,null,B.ci],t.L)
-B.Ix=s([B.cf,null,null,B.dv],t.L)
+B.J1=s([B.aH,null,null,B.ci],t.L)
+B.Iy=s([B.cf,null,null,B.dv],t.L)
 B.I_=s([B.eS,null,null,B.hL],t.L)
-B.Iy=s([B.cg,null,null,B.dx],t.L)
-B.Jt=s([B.dm,null,null,B.hM],t.L)
+B.Iz=s([B.cg,null,null,B.dx],t.L)
+B.Ju=s([B.dm,null,null,B.hM],t.L)
 B.I6=s([B.dq,B.dq,B.eY,null],t.L)
-B.Iz=s([B.dk,null,null,B.dw],t.L)
-B.J5=s([B.dl,null,null,B.dy],t.L)
+B.IA=s([B.dk,null,null,B.dw],t.L)
+B.J6=s([B.dl,null,null,B.dy],t.L)
 B.I7=s([B.bX,B.bX,B.ch,null],t.L)
-B.Lo=new A.da(["*",B.HV,"+",B.Jm,"-",B.Ip,".",B.IO,"/",B.Hj,"0",B.JA,"1",B.Jw,"2",B.I2,"3",B.JG,"4",B.Jv,"5",B.I0,"6",B.Ho,"7",B.Ic,"8",B.Jn,"9",B.Jp,"Alt",B.I4,"AltGraph",B.JB,"ArrowDown",B.Iu,"ArrowLeft",B.Iv,"ArrowRight",B.Iw,"ArrowUp",B.JF,"Clear",B.Js,"Control",B.I5,"Delete",B.J0,"End",B.Ix,"Enter",B.I_,"Home",B.Iy,"Insert",B.Jt,"Meta",B.I6,"PageDown",B.Iz,"PageUp",B.J5,"Shift",B.I7],A.am("da<l,T<f?>>"))
+B.Lo=new A.da(["*",B.HV,"+",B.Jn,"-",B.Iq,".",B.IP,"/",B.Hj,"0",B.JB,"1",B.Jx,"2",B.I2,"3",B.JH,"4",B.Jw,"5",B.I0,"6",B.Ho,"7",B.Ic,"8",B.Jo,"9",B.Jq,"Alt",B.I4,"AltGraph",B.JC,"ArrowDown",B.Iv,"ArrowLeft",B.Iw,"ArrowRight",B.Ix,"ArrowUp",B.JG,"Clear",B.Jt,"Control",B.I5,"Delete",B.J1,"End",B.Iy,"Enter",B.I_,"Home",B.Iz,"Insert",B.Ju,"Meta",B.I6,"PageDown",B.IA,"PageUp",B.J6,"Shift",B.I7],A.am("da<l,T<f?>>"))
 B.Lp=new A.da([B.zv,B.jo,B.iw,B.fJ,B.dS,B.nJ,B.dR,B.nH,B.cL,B.nK,B.cM,B.nI],t.Fp)
 B.LT={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
 B.uT=new A.bD(B.LT,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.li)
 B.LS={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
 B.kN=s(["Noto Sans TC"],t.s)
-B.IR=s(["Noto Sans HK","Noto Sans TC"],t.s)
+B.IS=s(["Noto Sans HK","Noto Sans TC"],t.s)
 B.HY=s(["Noto Sans JP"],t.s)
 B.Hp=s(["Noto Sans KR"],t.s)
 B.oQ=s(["Noto Sans SC"],t.s)
-B.JJ=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.hR=new A.bD(B.LS,[B.kN,B.kN,B.kN,B.IR,B.HY,B.Hp,B.oQ,B.oQ,B.JJ],t.VJ)
+B.JK=s(["Noto Sans SC","Noto Sans TC"],t.s)
+B.hR=new A.bD(B.LS,[B.kN,B.kN,B.kN,B.IS,B.HY,B.Hp,B.oQ,B.oQ,B.JK],t.VJ)
 B.LO={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.xX=new A.n(458907)
 B.xD=new A.n(458873)
@@ -95740,8 +95740,8 @@ B.ZF=new A.Xt(null)
 B.Zg=new A.UO(null)
 B.YO=new A.Uh(null)
 B.Zl=new A.UX(null)
-B.IY=s([B.Zv,B.ZF,B.Zg,B.YO,B.Zl],t.p)
-B.Or=new A.BZ(B.at,B.aI,B.cn,B.au,null,B.iN,null,0,B.IY,null)
+B.IZ=s([B.Zv,B.ZF,B.Zg,B.YO,B.Zl],t.p)
+B.Or=new A.BZ(B.at,B.aI,B.cn,B.au,null,B.iN,null,0,B.IZ,null)
 B.Os=new A.OM(null,null)
 B.cK=new A.qs(0,"idle")
 B.z_=new A.qs(1,"transientCallbacks")
@@ -95856,9 +95856,9 @@ B.zq=new A.dl([B.ae,B.aV,B.bN,B.aW,B.be],t.Lu)
 B.DT=new A.M(0.23529411764705882,0,0,0,B.h)
 B.M4=new A.h(0,4)
 B.BR=new A.dj(0.5,B.aM,B.DT,B.M4,10)
-B.J1=s([B.BR],t.sq)
+B.J2=s([B.BR],t.sq)
 B.Oq=new A.k_(B.mL,B.q)
-B.Pf=new A.ib(null,null,null,B.J1,B.Oq)
+B.Pf=new A.ib(null,null,null,B.J2,B.Oq)
 B.Pg=new A.a9(B.dm,!1,!0,!1,!1,B.m)
 B.zs=new A.a9(B.kU,!1,!1,!1,!0,B.m)
 B.Ph=new A.a9(B.oZ,!0,!1,!1,!1,B.m)
@@ -96655,8 +96655,8 @@ B.cV=new A.m5(3,"commit")
 B.Zq=new A.m5(4,"cancel")
 B.O8=new A.m(0.25,0.81,0.75,0.9400000000000001)
 B.Y3=new A.j5("\u304a\u3057\u307e\u3044",B.O8,56,1,!0,null)
-B.IA=s([B.Y3],t.Ml)
-B.YM=new A.wl(u.W,B.IA,null,null,null)
+B.IB=s([B.Y3],t.Ml)
+B.YM=new A.wl(u.W,B.IB,null,null,null)
 B.Zr=new A.m6(B.YM,null)
 B.ZO=new A.Zj(null)
 B.Zs=new A.m6(B.ZO,null)
@@ -96874,7 +96874,7 @@ return A.b([A.G(A.G(A.ad(),q),"Alphabetic"),A.G(A.G(A.ad(),q),"Ideographic")],t.
 s($,"b1F","aLC",()=>{var q="PlaceholderAlignment"
 return A.b([A.G(A.G(A.ad(),q),"Baseline"),A.G(A.G(A.ad(),q),"AboveBaseline"),A.G(A.G(A.ad(),q),"BelowBaseline"),A.G(A.G(A.ad(),q),"Top"),A.G(A.G(A.ad(),q),"Bottom"),A.G(A.G(A.ad(),q),"Middle")],t.W)})
 r($,"b1t","aLu",()=>A.cR().gY1()+"roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2")
-s($,"b0W","aL9",()=>A.aPT(B.IB))
+s($,"b0W","aL9",()=>A.aPT(B.IC))
 s($,"b0V","axN",()=>A.a9F(A.aMR($.aL9())))
 s($,"aZ4","cu",()=>{var q,p=A.G(A.G(A.on(),"window"),"screen")
 p=p==null?null:A.G(p,"width")
