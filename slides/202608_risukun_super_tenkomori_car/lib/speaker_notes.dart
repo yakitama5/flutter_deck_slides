@@ -2,7 +2,7 @@
 abstract final class SpeakerNotes {
   static const frontCover = '''
 それでは、発表を始めます。
-カスタマーテックの竹原といいます。
+竹原といいます。
 
 私は2年前に育休を取得しまして、今回はその時にこどものために絵本のご紹介をしたいと思います。
 
